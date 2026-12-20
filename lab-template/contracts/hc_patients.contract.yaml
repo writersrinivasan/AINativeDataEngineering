@@ -1,0 +1,21 @@
+dataset: hc_patients
+owner: mpi-stewards@hospital.example
+source: "Synthea-style patients from EHR_A, EHR_B, CLAIMS (duplicates expected: this feeds the MPI)"
+freshness_sla: "nightly MPI refresh within 2 h"
+policies: [MPI-04 matching & survivorship, PHI-01 minimum necessary]
+columns:
+  - { name: Id, type: string, nullable: false, unique: true, classification: internal }
+  - { name: MRN, type: string, classification: phi, masking: tokenize }
+  - { name: SOURCE, type: string, allowed: [EHR_A, EHR_B, CLAIMS], classification: internal }
+  - { name: FIRST, type: string, classification: phi, masking: drop_in_curated }
+  - { name: LAST, type: string, classification: phi, masking: drop_in_curated }
+  - { name: BIRTHDATE, type: date, classification: phi, masking: generalize_to_year }
+  - { name: GENDER, type: string, allowed: [F, M], classification: phi, masking: aggregate_only }
+  - { name: SSN, type: string, classification: phi, masking: tokenize }
+  - { name: ADDRESS, type: string, classification: phi, masking: drop_in_curated }
+  - { name: ZIP, type: string, classification: phi, masking: generalize_to_3_digits }
+  - { name: PHONE, type: string, classification: phi, masking: drop_in_curated }
+quality:
+  - "duplicate Id = 0"
+  - "twins (same last name, DOB, address; different first name) are never auto-merged (MPI-04)"
+  - "uncertain matches go to the steward queue"

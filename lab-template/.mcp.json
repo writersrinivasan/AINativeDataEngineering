@@ -1,0 +1,6 @@
+{
+  "mcpServers": {
+    "aidlc-lab": { "type": "http", "url": "http://localhost:3000/api/mcp" },
+    "readonly-sql-local": { "command": "python", "args": ["mcp/readonly_sql_server.py"], "env": { "DB_PATH": "data/sandbox.duckdb" } }
+  }
+}

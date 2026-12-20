@@ -1,0 +1,15 @@
+dataset: bank_transactions
+owner: fraud-data-team@bank.example
+source: paysim (synthetic)
+freshness_sla: "hourly step available within 10 min"
+columns:
+  - { name: txn_id, type: string, nullable: false, unique: true, classification: internal }
+  - { name: step, type: int, nullable: false, range: [1, 744] }
+  - { name: type, type: string, allowed: [PAYMENT, CASH_OUT, CASH_IN, TRANSFER, DEBIT] }
+  - { name: amount, type: decimal, nullable: false, min: 0 }
+  - { name: nameOrig, type: string, classification: pii, masking: tokenize }
+  - { name: memo, type: string, classification: confidential, untrusted_text: true }
+quality:
+  - "duplicate txn_id = 0"
+  - "null oldbalanceOrg < 1%"
+  - "isFraud only on TRANSFER or CASH_OUT"

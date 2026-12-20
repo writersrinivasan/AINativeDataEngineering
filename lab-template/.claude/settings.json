@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "deny": ["Read(./.env)", "Read(./secrets/**)", "Bash(rm -rf:*)", "Bash(git push:*)"],
+    "ask": ["Bash(pip install:*)", "Bash(docker:*)"]
+  },
+  "hooks": {
+    "PreToolUse": [
+      { "matcher": "Bash|mcp__.*", "hooks": [{ "type": "command", "command": "python hooks/guard_sql.py" }] }
+    ]
+  }
+}

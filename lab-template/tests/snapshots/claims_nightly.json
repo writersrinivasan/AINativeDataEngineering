@@ -1,0 +1,5828 @@
+[
+{
+"id": "CLM700000",
+"dx": "C61",
+"amt": 1237,
+"payer": "MEDI"
+},
+{
+"id": "CLM700003",
+"dx": "I10",
+"amt": 210.54,
+"payer": "MEDI"
+},
+{
+"id": "CLM700004",
+"dx": "Z0000",
+"amt": 1254,
+"payer": "AETN"
+},
+{
+"id": "CLM700005",
+"dx": "A419",
+"amt": 1370,
+"payer": "BLUE"
+},
+{
+"id": "CLM700006",
+"dx": "O80",
+"amt": 546.53,
+"payer": "SELF"
+},
+{
+"id": "CLM700007",
+"dx": "Z0000",
+"amt": 387.22,
+"payer": "MEDI"
+},
+{
+"id": "CLM700008",
+"dx": "I5022",
+"amt": 1662,
+"payer": "BLUE"
+},
+{
+"id": "CLM700010",
+"dx": "Z0000",
+"amt": 675.51,
+"payer": "MEDI"
+},
+{
+"id": "CLM700011",
+"dx": "C61",
+"amt": 2468,
+"payer": "BLUE"
+},
+{
+"id": "CLM700012",
+"dx": "A419",
+"amt": 254.21,
+"payer": "SELF"
+},
+{
+"id": "CLM700013",
+"dx": "A419",
+"amt": 806.0,
+"payer": "MEDI"
+},
+{
+"id": "CLM700014",
+"dx": "C61",
+"amt": 316.06,
+"payer": "MEDI"
+},
+{
+"id": "CLM700015",
+"dx": "J449",
+"amt": 2010,
+"payer": "SELF"
+},
+{
+"id": "CLM700016",
+"dx": "E119",
+"amt": 284.19,
+"payer": "AETN"
+},
+{
+"id": "CLM700017",
+"dx": "J449",
+"amt": 1026,
+"payer": "MEDI"
+},
+{
+"id": "CLM700018",
+"dx": "J449",
+"amt": 2491,
+"payer": "MEDI"
+},
+{
+"id": "CLM700020",
+"dx": "O80",
+"amt": 1142,
+"payer": "MEDI"
+},
+{
+"id": "CLM700021",
+"dx": "J189",
+"amt": 1528,
+"payer": "BLUE"
+},
+{
+"id": "CLM700024",
+"dx": "I5022",
+"amt": 3110,
+"payer": "MEDI"
+},
+{
+"id": "CLM700025",
+"dx": "I5022",
+"amt": 310.98,
+"payer": "MEDI"
+},
+{
+"id": "CLM700026",
+"dx": "J189",
+"amt": 716.4,
+"payer": "MEDI"
+},
+{
+"id": "CLM700027",
+"dx": "I5022",
+"amt": 1027,
+"payer": "MEDI"
+},
+{
+"id": "CLM700029",
+"dx": "Z0000",
+"amt": 497.99,
+"payer": "AETN"
+},
+{
+"id": "CLM700030",
+"dx": "I5022",
+"amt": 518.82,
+"payer": "SELF"
+},
+{
+"id": "CLM700031",
+"dx": "N179",
+"amt": 332.55,
+"payer": "MEDI"
+},
+{
+"id": "CLM700032",
+"dx": "Z0000",
+"amt": 248.4,
+"payer": "SELF"
+},
+{
+"id": "CLM700033",
+"dx": "Z0000",
+"amt": 630.44,
+"payer": "MEDI"
+},
+{
+"id": "CLM700034",
+"dx": "J449",
+"amt": 2432,
+"payer": "SELF"
+},
+{
+"id": "CLM700035",
+"dx": "I5022",
+"amt": 879.39,
+"payer": "MEDI"
+},
+{
+"id": "CLM700036",
+"dx": "E119",
+"amt": 563.53,
+"payer": "SELF"
+},
+{
+"id": "CLM700038",
+"dx": "O80",
+"amt": 3516,
+"payer": "MEDI"
+},
+{
+"id": "CLM700039",
+"dx": "N179",
+"amt": 483.25,
+"payer": "MEDI"
+},
+{
+"id": "CLM700041",
+"dx": "Z0000",
+"amt": 491.31,
+"payer": "SELF"
+},
+{
+"id": "CLM700042",
+"dx": "E119",
+"amt": 386.59,
+"payer": "AETN"
+},
+{
+"id": "CLM700043",
+"dx": "N179",
+"amt": 195.67,
+"payer": "SELF"
+},
+{
+"id": "CLM700044",
+"dx": "J449",
+"amt": 577.17,
+"payer": "MEDI"
+},
+{
+"id": "CLM700045",
+"dx": "Z0000",
+"amt": 1407,
+"payer": "SELF"
+},
+{
+"id": "CLM700047",
+"dx": "I10",
+"amt": 6199,
+"payer": "AETN"
+},
+{
+"id": "CLM700048",
+"dx": "I10",
+"amt": 559.17,
+"payer": "MEDI"
+},
+{
+"id": "CLM700050",
+"dx": "E11.9X",
+"amt": 969.41,
+"payer": "MEDI"
+},
+{
+"id": "CLM700051",
+"dx": "O80",
+"amt": 1359,
+"payer": "MEDI"
+},
+{
+"id": "CLM700052",
+"dx": "C61",
+"amt": 388.39,
+"payer": "SELF"
+},
+{
+"id": "CLM700053",
+"dx": "R69",
+"amt": 253.27,
+"payer": "AETN"
+},
+{
+"id": "CLM700054",
+"dx": "I10",
+"amt": 2459,
+"payer": "BLUE"
+},
+{
+"id": "CLM700055",
+"dx": "O80",
+"amt": 869.41,
+"payer": "MEDI"
+},
+{
+"id": "CLM700056",
+"dx": "J449",
+"amt": 1183,
+"payer": "MEDI"
+},
+{
+"id": "CLM700057",
+"dx": "C61",
+"amt": 190.77,
+"payer": "AETN"
+},
+{
+"id": "CLM700060",
+"dx": "I10",
+"amt": 298.93,
+"payer": "MEDI"
+},
+{
+"id": "CLM700061",
+"dx": "I5022",
+"amt": 1034,
+"payer": "AETN"
+},
+{
+"id": "CLM700062",
+"dx": "A419",
+"amt": 1230,
+"payer": "MEDI"
+},
+{
+"id": "CLM700063",
+"dx": "O80",
+"amt": 1188,
+"payer": "MEDI"
+},
+{
+"id": "CLM700064",
+"dx": "I5022",
+"amt": 887.17,
+"payer": "BLUE"
+},
+{
+"id": "CLM700065",
+"dx": "E119",
+"amt": 652.99,
+"payer": "SELF"
+},
+{
+"id": "CLM700066",
+"dx": "J189",
+"amt": 911.35,
+"payer": "BLUE"
+},
+{
+"id": "CLM700067",
+"dx": "Z0000",
+"amt": 2406,
+"payer": "MEDI"
+},
+{
+"id": "CLM700068",
+"dx": "J189",
+"amt": 303.69,
+"payer": "MEDI"
+},
+{
+"id": "CLM700069",
+"dx": "J449",
+"amt": 726.61,
+"payer": "MEDI"
+},
+{
+"id": "CLM700070",
+"dx": "C61",
+"amt": 494.87,
+"payer": "MEDI"
+},
+{
+"id": "CLM700071",
+"dx": "O80",
+"amt": 3103,
+"payer": "SELF"
+},
+{
+"id": "CLM700072",
+"dx": "E119",
+"amt": 2206,
+"payer": "SELF"
+},
+{
+"id": "CLM700073",
+"dx": "A419",
+"amt": 662.52,
+"payer": "MEDI"
+},
+{
+"id": "CLM700074",
+"dx": "J449",
+"amt": 299.61,
+"payer": "AETN"
+},
+{
+"id": "CLM700077",
+"dx": "I10",
+"amt": 5173,
+"payer": "SELF"
+},
+{
+"id": "CLM700078",
+"dx": "I10",
+"amt": 266.06,
+"payer": "MEDI"
+},
+{
+"id": "CLM700079",
+"dx": "C61",
+"amt": 390.31,
+"payer": "BLUE"
+},
+{
+"id": "CLM700080",
+"dx": "A419",
+"amt": 350.92,
+"payer": "MEDI"
+},
+{
+"id": "CLM700081",
+"dx": "J189",
+"amt": 37.89,
+"payer": "SELF"
+},
+{
+"id": "CLM700082",
+"dx": "J189",
+"amt": 228.04,
+"payer": "AETN"
+},
+{
+"id": "CLM700084",
+"dx": "I5022",
+"amt": 535.13,
+"payer": "BLUE"
+},
+{
+"id": "CLM700085",
+"dx": "I5022",
+"amt": 736.23,
+"payer": "MEDI"
+},
+{
+"id": "CLM700087",
+"dx": "J449",
+"amt": 5904,
+"payer": "BLUE"
+},
+{
+"id": "CLM700088",
+"dx": "J189",
+"amt": 1310,
+"payer": "SELF"
+},
+{
+"id": "CLM700089",
+"dx": "C61",
+"amt": 1697,
+"payer": "AETN"
+},
+{
+"id": "CLM700090",
+"dx": "N179",
+"amt": 223.73,
+"payer": "AETN"
+},
+{
+"id": "CLM700091",
+"dx": "J449",
+"amt": 1954,
+"payer": "AETN"
+},
+{
+"id": "CLM700092",
+"dx": "C61",
+"amt": 924.02,
+"payer": "BLUE"
+},
+{
+"id": "CLM700093",
+"dx": "O80",
+"amt": 521.32,
+"payer": "MEDI"
+},
+{
+"id": "CLM700094",
+"dx": "O80",
+"amt": 265.03,
+"payer": "SELF"
+},
+{
+"id": "CLM700096",
+"dx": "A419",
+"amt": 1482,
+"payer": "SELF"
+},
+{
+"id": "CLM700099",
+"dx": "E119",
+"amt": 2031,
+"payer": "AETN"
+},
+{
+"id": "CLM700100",
+"dx": "E119",
+"amt": 200.55,
+"payer": "SELF"
+},
+{
+"id": "CLM700101",
+"dx": "Z0000",
+"amt": 858.07,
+"payer": "BLUE"
+},
+{
+"id": "CLM700102",
+"dx": "I10",
+"amt": 85.16,
+"payer": "AETN"
+},
+{
+"id": "CLM700104",
+"dx": "O80",
+"amt": 1014,
+"payer": "AETN"
+},
+{
+"id": "CLM700105",
+"dx": "Z0000",
+"amt": 1249,
+"payer": "BLUE"
+},
+{
+"id": "CLM700106",
+"dx": "N179",
+"amt": 2338,
+"payer": "MEDI"
+},
+{
+"id": "CLM700107",
+"dx": "Z0000",
+"amt": 155.74,
+"payer": "MEDI"
+},
+{
+"id": "CLM700108",
+"dx": "J189",
+"amt": 2542,
+"payer": "AETN"
+},
+{
+"id": "CLM700109",
+"dx": "N179",
+"amt": 2897,
+"payer": "MEDI"
+},
+{
+"id": "CLM700110",
+"dx": "N179",
+"amt": 424.89,
+"payer": "BLUE"
+},
+{
+"id": "CLM700111",
+"dx": "E119",
+"amt": 1928,
+"payer": "AETN"
+},
+{
+"id": "CLM700112",
+"dx": "N179",
+"amt": 497.75,
+"payer": "MEDI"
+},
+{
+"id": "CLM700113",
+"dx": "J449",
+"amt": 918.7,
+"payer": "MEDI"
+},
+{
+"id": "CLM700114",
+"dx": "E119",
+"amt": 886.48,
+"payer": "MEDI"
+},
+{
+"id": "CLM700115",
+"dx": "I5022",
+"amt": 575.2,
+"payer": "MEDI"
+},
+{
+"id": "CLM700116",
+"dx": "C61",
+"amt": 1532,
+"payer": "AETN"
+},
+{
+"id": "CLM700119",
+"dx": "I5022",
+"amt": 696.98,
+"payer": "MEDI"
+},
+{
+"id": "CLM700120",
+"dx": "O80",
+"amt": 889.17,
+"payer": "SELF"
+},
+{
+"id": "CLM700121",
+"dx": "N179",
+"amt": 771.46,
+"payer": "MEDI"
+},
+{
+"id": "CLM700122",
+"dx": "A419",
+"amt": 956.61,
+"payer": "MEDI"
+},
+{
+"id": "CLM700123",
+"dx": "J189",
+"amt": 385.09,
+"payer": "MEDI"
+},
+{
+"id": "CLM700124",
+"dx": "I10",
+"amt": 87.9,
+"payer": "AETN"
+},
+{
+"id": "CLM700125",
+"dx": "I5022",
+"amt": 364.85,
+"payer": "SELF"
+},
+{
+"id": "CLM700127",
+"dx": "Z0000",
+"amt": 2536,
+"payer": "MEDI"
+},
+{
+"id": "CLM700130",
+"dx": "E119",
+"amt": 858.84,
+"payer": "MEDI"
+},
+{
+"id": "CLM700131",
+"dx": "O80",
+"amt": 403.37,
+"payer": "MEDI"
+},
+{
+"id": "CLM700132",
+"dx": "I5022",
+"amt": 965.94,
+"payer": "AETN"
+},
+{
+"id": "CLM700134",
+"dx": "I5022",
+"amt": 155.07,
+"payer": "SELF"
+},
+{
+"id": "CLM700135",
+"dx": "O80",
+"amt": 435.66,
+"payer": "SELF"
+},
+{
+"id": "CLM700139",
+"dx": "O80",
+"amt": 968.65,
+"payer": "MEDI"
+},
+{
+"id": "CLM700142",
+"dx": "E119",
+"amt": 178.12,
+"payer": "SELF"
+},
+{
+"id": "CLM700143",
+"dx": "Z0000",
+"amt": 593.38,
+"payer": "SELF"
+},
+{
+"id": "CLM700144",
+"dx": "O80",
+"amt": 2990,
+"payer": "MEDI"
+},
+{
+"id": "CLM700145",
+"dx": "I10",
+"amt": 621.82,
+"payer": "SELF"
+},
+{
+"id": "CLM700146",
+"dx": "I10",
+"amt": 546.66,
+"payer": "SELF"
+},
+{
+"id": "CLM700147",
+"dx": "N179",
+"amt": 391.9,
+"payer": "BLUE"
+},
+{
+"id": "CLM700148",
+"dx": "J449",
+"amt": 3024,
+"payer": "AETN"
+},
+{
+"id": "CLM700149",
+"dx": "Z0000",
+"amt": 644.29,
+"payer": "AETN"
+},
+{
+"id": "CLM700150",
+"dx": "I5022",
+"amt": 514.84,
+"payer": "AETN"
+},
+{
+"id": "CLM700151",
+"dx": "J189",
+"amt": 131.71,
+"payer": "SELF"
+},
+{
+"id": "CLM700153",
+"dx": "J189",
+"amt": 227.64,
+"payer": "AETN"
+},
+{
+"id": "CLM700154",
+"dx": "N179",
+"amt": 1012,
+"payer": "SELF"
+},
+{
+"id": "CLM700155",
+"dx": "O80",
+"amt": 275.93,
+"payer": "MEDI"
+},
+{
+"id": "CLM700157",
+"dx": "I10",
+"amt": 390.21,
+"payer": "BLUE"
+},
+{
+"id": "CLM700158",
+"dx": "J449",
+"amt": 1113,
+"payer": "AETN"
+},
+{
+"id": "CLM700159",
+"dx": "I5022",
+"amt": 209.99,
+"payer": "MEDI"
+},
+{
+"id": "CLM700160",
+"dx": "Z0000",
+"amt": 1186,
+"payer": "MEDI"
+},
+{
+"id": "CLM700161",
+"dx": "O80",
+"amt": 167.0,
+"payer": "MEDI"
+},
+{
+"id": "CLM700162",
+"dx": "O80",
+"amt": 1022,
+"payer": "AETN"
+},
+{
+"id": "CLM700163",
+"dx": "N179",
+"amt": 74.93,
+"payer": "MEDI"
+},
+{
+"id": "CLM700164",
+"dx": "I10",
+"amt": 589.82,
+"payer": "SELF"
+},
+{
+"id": "CLM700165",
+"dx": "Z0000",
+"amt": 4768,
+"payer": "MEDI"
+},
+{
+"id": "CLM700166",
+"dx": "J189",
+"amt": 879.55,
+"payer": "SELF"
+},
+{
+"id": "CLM700167",
+"dx": "I5022",
+"amt": 830.28,
+"payer": "MEDI"
+},
+{
+"id": "CLM700168",
+"dx": "C61",
+"amt": 312.53,
+"payer": "AETN"
+},
+{
+"id": "CLM700169",
+"dx": "J449",
+"amt": 778.94,
+"payer": "BLUE"
+},
+{
+"id": "CLM700170",
+"dx": "N179",
+"amt": 1475,
+"payer": "MEDI"
+},
+{
+"id": "CLM700171",
+"dx": "N179",
+"amt": 592.94,
+"payer": "MEDI"
+},
+{
+"id": "CLM700172",
+"dx": "C61",
+"amt": 2505,
+"payer": "BLUE"
+},
+{
+"id": "CLM700173",
+"dx": "N179",
+"amt": 8539,
+"payer": "BLUE"
+},
+{
+"id": "CLM700174",
+"dx": "J449",
+"amt": 661.86,
+"payer": "MEDI"
+},
+{
+"id": "CLM700175",
+"dx": "A419",
+"amt": 1715,
+"payer": "MEDI"
+},
+{
+"id": "CLM700176",
+"dx": "E119",
+"amt": 407.91,
+"payer": "AETN"
+},
+{
+"id": "CLM700177",
+"dx": "O80",
+"amt": 994.29,
+"payer": "SELF"
+},
+{
+"id": "CLM700178",
+"dx": "Z0000",
+"amt": 268.31,
+"payer": "AETN"
+},
+{
+"id": "CLM700180",
+"dx": "C61",
+"amt": 1198,
+"payer": "SELF"
+},
+{
+"id": "CLM700181",
+"dx": "Z0000",
+"amt": 198.41,
+"payer": "SELF"
+},
+{
+"id": "CLM700182",
+"dx": "E119",
+"amt": 741.02,
+"payer": "SELF"
+},
+{
+"id": "CLM700183",
+"dx": "C61",
+"amt": 2572,
+"payer": "SELF"
+},
+{
+"id": "CLM700185",
+"dx": "I5022",
+"amt": 836.2,
+"payer": "MEDI"
+},
+{
+"id": "CLM700186",
+"dx": "C61",
+"amt": 1474,
+"payer": "MEDI"
+},
+{
+"id": "CLM700188",
+"dx": "J449",
+"amt": 321.92,
+"payer": "MEDI"
+},
+{
+"id": "CLM700189",
+"dx": "I5022",
+"amt": 252.94,
+"payer": "AETN"
+},
+{
+"id": "CLM700191",
+"dx": "O80",
+"amt": 1413,
+"payer": "AETN"
+},
+{
+"id": "CLM700192",
+"dx": "J189",
+"amt": 73.46,
+"payer": "AETN"
+},
+{
+"id": "CLM700194",
+"dx": "A419",
+"amt": 710.78,
+"payer": "BLUE"
+},
+{
+"id": "CLM700195",
+"dx": "C61",
+"amt": 3510,
+"payer": "BLUE"
+},
+{
+"id": "CLM700196",
+"dx": "Z0000",
+"amt": 590.79,
+"payer": "SELF"
+},
+{
+"id": "CLM700198",
+"dx": "Z0000",
+"amt": 2068,
+"payer": "AETN"
+},
+{
+"id": "CLM700199",
+"dx": "N179",
+"amt": 172.58,
+"payer": "MEDI"
+},
+{
+"id": "CLM700200",
+"dx": "C61",
+"amt": 649.92,
+"payer": "SELF"
+},
+{
+"id": "CLM700201",
+"dx": "A419",
+"amt": 713.06,
+"payer": "MEDI"
+},
+{
+"id": "CLM700202",
+"dx": "E119",
+"amt": 1042,
+"payer": "SELF"
+},
+{
+"id": "CLM700204",
+"dx": "J449",
+"amt": 1503,
+"payer": "MEDI"
+},
+{
+"id": "CLM700205",
+"dx": "J189",
+"amt": 124.91,
+"payer": "MEDI"
+},
+{
+"id": "CLM700206",
+"dx": "E119",
+"amt": 1866,
+"payer": "SELF"
+},
+{
+"id": "CLM700207",
+"dx": "I10",
+"amt": 1367,
+"payer": "BLUE"
+},
+{
+"id": "CLM700208",
+"dx": "O80",
+"amt": 227.64,
+"payer": "MEDI"
+},
+{
+"id": "CLM700209",
+"dx": "A419",
+"amt": 203.6,
+"payer": "SELF"
+},
+{
+"id": "CLM700210",
+"dx": "N179",
+"amt": 279.25,
+"payer": "BLUE"
+},
+{
+"id": "CLM700211",
+"dx": "J189",
+"amt": 547.18,
+"payer": "AETN"
+},
+{
+"id": "CLM700212",
+"dx": "E119",
+"amt": 1312,
+"payer": "MEDI"
+},
+{
+"id": "CLM700213",
+"dx": "A419",
+"amt": 1446,
+"payer": "AETN"
+},
+{
+"id": "CLM700214",
+"dx": "O80",
+"amt": 158.89,
+"payer": "SELF"
+},
+{
+"id": "CLM700215",
+"dx": "C61",
+"amt": 904.4,
+"payer": "SELF"
+},
+{
+"id": "CLM700217",
+"dx": "N179",
+"amt": 986.41,
+"payer": "SELF"
+},
+{
+"id": "CLM700218",
+"dx": "A419",
+"amt": 2088,
+"payer": "SELF"
+},
+{
+"id": "CLM700219",
+"dx": "J189",
+"amt": 60.63,
+"payer": "MEDI"
+},
+{
+"id": "CLM700220",
+"dx": "I10",
+"amt": 663.7,
+"payer": "MEDI"
+},
+{
+"id": "CLM700221",
+"dx": "N179",
+"amt": 95.48,
+"payer": "AETN"
+},
+{
+"id": "CLM700222",
+"dx": "J189",
+"amt": 752.78,
+"payer": "BLUE"
+},
+{
+"id": "CLM700223",
+"dx": "Z0000",
+"amt": 548.21,
+"payer": "AETN"
+},
+{
+"id": "CLM700224",
+"dx": "C61",
+"amt": 313.87,
+"payer": "BLUE"
+},
+{
+"id": "CLM700225",
+"dx": "A419",
+"amt": 207.86,
+"payer": "AETN"
+},
+{
+"id": "CLM700227",
+"dx": "A419",
+"amt": 501.43,
+"payer": "MEDI"
+},
+{
+"id": "CLM700228",
+"dx": "O80",
+"amt": 460.45,
+"payer": "BLUE"
+},
+{
+"id": "CLM700231",
+"dx": "I10",
+"amt": 468.54,
+"payer": "MEDI"
+},
+{
+"id": "CLM700232",
+"dx": "I10",
+"amt": 1148,
+"payer": "AETN"
+},
+{
+"id": "CLM700234",
+"dx": "J449",
+"amt": 412.75,
+"payer": "SELF"
+},
+{
+"id": "CLM700235",
+"dx": "I10",
+"amt": 2293,
+"payer": "SELF"
+},
+{
+"id": "CLM700236",
+"dx": "I5022",
+"amt": 175.2,
+"payer": "MEDI"
+},
+{
+"id": "CLM700237",
+"dx": "J449",
+"amt": 1542,
+"payer": "AETN"
+},
+{
+"id": "CLM700238",
+"dx": "N179",
+"amt": 266.12,
+"payer": "SELF"
+},
+{
+"id": "CLM700239",
+"dx": "C61",
+"amt": 211.8,
+"payer": "MEDI"
+},
+{
+"id": "CLM700240",
+"dx": "Z0000",
+"amt": 685.22,
+"payer": "MEDI"
+},
+{
+"id": "CLM700243",
+"dx": "C61",
+"amt": 304.04,
+"payer": "AETN"
+},
+{
+"id": "CLM700244",
+"dx": "O80",
+"amt": 435.99,
+"payer": "MEDI"
+},
+{
+"id": "CLM700245",
+"dx": "J449",
+"amt": 1671,
+"payer": "SELF"
+},
+{
+"id": "CLM700246",
+"dx": "N179",
+"amt": 875.36,
+"payer": "BLUE"
+},
+{
+"id": "CLM700247",
+"dx": "N179",
+"amt": 859.86,
+"payer": "SELF"
+},
+{
+"id": "CLM700248",
+"dx": "I5022",
+"amt": 1287,
+"payer": "BLUE"
+},
+{
+"id": "CLM700250",
+"dx": "J189",
+"amt": 877.39,
+"payer": "MEDI"
+},
+{
+"id": "CLM700252",
+"dx": "I10",
+"amt": 431.06,
+"payer": "SELF"
+},
+{
+"id": "CLM700254",
+"dx": "J449",
+"amt": 1705,
+"payer": "MEDI"
+},
+{
+"id": "CLM700255",
+"dx": "O80",
+"amt": 1205,
+"payer": "MEDI"
+},
+{
+"id": "CLM700256",
+"dx": "A419",
+"amt": 462.85,
+"payer": "BLUE"
+},
+{
+"id": "CLM700257",
+"dx": "A419",
+"amt": 972.87,
+"payer": "BLUE"
+},
+{
+"id": "CLM700258",
+"dx": "I5022",
+"amt": 2004,
+"payer": "BLUE"
+},
+{
+"id": "CLM700259",
+"dx": "E119",
+"amt": 154.84,
+"payer": "MEDI"
+},
+{
+"id": "CLM700261",
+"dx": "I10",
+"amt": 270.63,
+"payer": "AETN"
+},
+{
+"id": "CLM700262",
+"dx": "I10",
+"amt": 352.38,
+"payer": "AETN"
+},
+{
+"id": "CLM700263",
+"dx": "J189",
+"amt": 229.46,
+"payer": "MEDI"
+},
+{
+"id": "CLM700264",
+"dx": "I5022",
+"amt": 153.41,
+"payer": "MEDI"
+},
+{
+"id": "CLM700265",
+"dx": "E119",
+"amt": 155.12,
+"payer": "MEDI"
+},
+{
+"id": "CLM700266",
+"dx": "I10",
+"amt": 931.61,
+"payer": "AETN"
+},
+{
+"id": "CLM700267",
+"dx": "N179",
+"amt": 150.39,
+"payer": "MEDI"
+},
+{
+"id": "CLM700268",
+"dx": "N179",
+"amt": 581.03,
+"payer": "SELF"
+},
+{
+"id": "CLM700269",
+"dx": "I10",
+"amt": 2393,
+"payer": "AETN"
+},
+{
+"id": "CLM700270",
+"dx": "A419",
+"amt": 368.91,
+"payer": "MEDI"
+},
+{
+"id": "CLM700271",
+"dx": "C61",
+"amt": 281.15,
+"payer": "MEDI"
+},
+{
+"id": "CLM700272",
+"dx": "E119",
+"amt": 247.71,
+"payer": "MEDI"
+},
+{
+"id": "CLM700276",
+"dx": "O80",
+"amt": 897.16,
+"payer": "MEDI"
+},
+{
+"id": "CLM700277",
+"dx": "A419",
+"amt": 64.3,
+"payer": "BLUE"
+},
+{
+"id": "CLM700278",
+"dx": "O80",
+"amt": 430.53,
+"payer": "SELF"
+},
+{
+"id": "CLM700279",
+"dx": "A419",
+"amt": 1876,
+"payer": "BLUE"
+},
+{
+"id": "CLM700280",
+"dx": "E119",
+"amt": 1559,
+"payer": "MEDI"
+},
+{
+"id": "CLM700282",
+"dx": "I10",
+"amt": 97.7,
+"payer": "MEDI"
+},
+{
+"id": "CLM700284",
+"dx": "O80",
+"amt": 170.89,
+"payer": "MEDI"
+},
+{
+"id": "CLM700285",
+"dx": "N179",
+"amt": 529.11,
+"payer": "SELF"
+},
+{
+"id": "CLM700286",
+"dx": "Z0000",
+"amt": 1500,
+"payer": "MEDI"
+},
+{
+"id": "CLM700287",
+"dx": "Z0000",
+"amt": 309.88,
+"payer": "MEDI"
+},
+{
+"id": "CLM700288",
+"dx": "A419",
+"amt": 1636,
+"payer": "MEDI"
+},
+{
+"id": "CLM700289",
+"dx": "J189",
+"amt": 938.22,
+"payer": "MEDI"
+},
+{
+"id": "CLM700291",
+"dx": "I5022",
+"amt": 780.56,
+"payer": "BLUE"
+},
+{
+"id": "CLM700292",
+"dx": "E119",
+"amt": 740.0,
+"payer": "MEDI"
+},
+{
+"id": "CLM700293",
+"dx": "A419",
+"amt": 765.47,
+"payer": "MEDI"
+},
+{
+"id": "CLM700295",
+"dx": "N179",
+"amt": 1651,
+"payer": "AETN"
+},
+{
+"id": "CLM700296",
+"dx": "I5022",
+"amt": 146.26,
+"payer": "MEDI"
+},
+{
+"id": "CLM700297",
+"dx": "I5022",
+"amt": 397.76,
+"payer": "MEDI"
+},
+{
+"id": "CLM700298",
+"dx": "E119",
+"amt": 5932,
+"payer": "BLUE"
+},
+{
+"id": "CLM700299",
+"dx": "Z0000",
+"amt": 1681,
+"payer": "BLUE"
+},
+{
+"id": "CLM700300",
+"dx": "E119",
+"amt": 1800,
+"payer": "AETN"
+},
+{
+"id": "CLM700301",
+"dx": "O80",
+"amt": 325.79,
+"payer": "MEDI"
+},
+{
+"id": "CLM700302",
+"dx": "C61",
+"amt": 1126,
+"payer": "AETN"
+},
+{
+"id": "CLM700303",
+"dx": "C61",
+"amt": 769.05,
+"payer": "BLUE"
+},
+{
+"id": "CLM700305",
+"dx": "Z0000",
+"amt": 211.53,
+"payer": "BLUE"
+},
+{
+"id": "CLM700306",
+"dx": "N179",
+"amt": 576.55,
+"payer": "MEDI"
+},
+{
+"id": "CLM700307",
+"dx": "J189",
+"amt": 234.68,
+"payer": "MEDI"
+},
+{
+"id": "CLM700308",
+"dx": "J189",
+"amt": 241.29,
+"payer": "MEDI"
+},
+{
+"id": "CLM700309",
+"dx": "Z0000",
+"amt": 493.83,
+"payer": "BLUE"
+},
+{
+"id": "CLM700310",
+"dx": "C61",
+"amt": 136.44,
+"payer": "AETN"
+},
+{
+"id": "CLM700311",
+"dx": "N179",
+"amt": 75.68,
+"payer": "AETN"
+},
+{
+"id": "CLM700312",
+"dx": "I5022",
+"amt": 1106,
+"payer": "BLUE"
+},
+{
+"id": "CLM700313",
+"dx": "N179",
+"amt": 161.28,
+"payer": "MEDI"
+},
+{
+"id": "CLM700314",
+"dx": "N179",
+"amt": 580.64,
+"payer": "BLUE"
+},
+{
+"id": "CLM700317",
+"dx": "N179",
+"amt": 61.87,
+"payer": "SELF"
+},
+{
+"id": "CLM700318",
+"dx": "I5022",
+"amt": 463.45,
+"payer": "SELF"
+},
+{
+"id": "CLM700320",
+"dx": "J189",
+"amt": 209.36,
+"payer": "SELF"
+},
+{
+"id": "CLM700321",
+"dx": "E119",
+"amt": 5478,
+"payer": "AETN"
+},
+{
+"id": "CLM700322",
+"dx": "O80",
+"amt": 690.4,
+"payer": "MEDI"
+},
+{
+"id": "CLM700323",
+"dx": "C61",
+"amt": 5969,
+"payer": "SELF"
+},
+{
+"id": "CLM700324",
+"dx": "N179",
+"amt": 17228,
+"payer": "MEDI"
+},
+{
+"id": "CLM700326",
+"dx": "J189",
+"amt": 455.01,
+"payer": "SELF"
+},
+{
+"id": "CLM700327",
+"dx": "I10",
+"amt": 415.44,
+"payer": "SELF"
+},
+{
+"id": "CLM700328",
+"dx": "Z0000",
+"amt": 70.81,
+"payer": "AETN"
+},
+{
+"id": "CLM700329",
+"dx": "I10",
+"amt": 703.64,
+"payer": "MEDI"
+},
+{
+"id": "CLM700330",
+"dx": "I10",
+"amt": 390.75,
+"payer": "AETN"
+},
+{
+"id": "CLM700331",
+"dx": "N179",
+"amt": 362.84,
+"payer": "MEDI"
+},
+{
+"id": "CLM700332",
+"dx": "N179",
+"amt": 984.63,
+"payer": "BLUE"
+},
+{
+"id": "CLM700333",
+"dx": "C61",
+"amt": 2422,
+"payer": "MEDI"
+},
+{
+"id": "CLM700334",
+"dx": "I5022",
+"amt": 686.61,
+"payer": "AETN"
+},
+{
+"id": "CLM700335",
+"dx": "Z0000",
+"amt": 99.33,
+"payer": "BLUE"
+},
+{
+"id": "CLM700336",
+"dx": "I10",
+"amt": 491.93,
+"payer": "SELF"
+},
+{
+"id": "CLM700337",
+"dx": "N179",
+"amt": 349.06,
+"payer": "BLUE"
+},
+{
+"id": "CLM700338",
+"dx": "A419",
+"amt": 1993,
+"payer": "MEDI"
+},
+{
+"id": "CLM700340",
+"dx": "I10",
+"amt": 1525,
+"payer": "AETN"
+},
+{
+"id": "CLM700341",
+"dx": "A419",
+"amt": 531.81,
+"payer": "MEDI"
+},
+{
+"id": "CLM700342",
+"dx": "I5022",
+"amt": 457.39,
+"payer": "BLUE"
+},
+{
+"id": "CLM700343",
+"dx": "J449",
+"amt": 1183,
+"payer": "MEDI"
+},
+{
+"id": "CLM700344",
+"dx": "C61",
+"amt": 419.44,
+"payer": "AETN"
+},
+{
+"id": "CLM700345",
+"dx": "I5022",
+"amt": 203.22,
+"payer": "MEDI"
+},
+{
+"id": "CLM700346",
+"dx": "Z0000",
+"amt": 2190,
+"payer": "BLUE"
+},
+{
+"id": "CLM700347",
+"dx": "N179",
+"amt": 816.31,
+"payer": "BLUE"
+},
+{
+"id": "CLM700348",
+"dx": "A419",
+"amt": 370.97,
+"payer": "AETN"
+},
+{
+"id": "CLM700349",
+"dx": "E119",
+"amt": 4457,
+"payer": "BLUE"
+},
+{
+"id": "CLM700350",
+"dx": "I10",
+"amt": 278.29,
+"payer": "SELF"
+},
+{
+"id": "CLM700351",
+"dx": "I10",
+"amt": 686.42,
+"payer": "SELF"
+},
+{
+"id": "CLM700352",
+"dx": "I5022",
+"amt": 789.25,
+"payer": "MEDI"
+},
+{
+"id": "CLM700353",
+"dx": "C61",
+"amt": 242.65,
+"payer": "MEDI"
+},
+{
+"id": "CLM700354",
+"dx": "J189",
+"amt": 134.36,
+"payer": "MEDI"
+},
+{
+"id": "CLM700355",
+"dx": "E119",
+"amt": 405.29,
+"payer": "MEDI"
+},
+{
+"id": "CLM700357",
+"dx": "C61",
+"amt": 288.22,
+"payer": "AETN"
+},
+{
+"id": "CLM700359",
+"dx": "O80",
+"amt": 265.19,
+"payer": "MEDI"
+},
+{
+"id": "CLM700360",
+"dx": "J189",
+"amt": 377.88,
+"payer": "MEDI"
+},
+{
+"id": "CLM700361",
+"dx": "A419",
+"amt": 240.53,
+"payer": "MEDI"
+},
+{
+"id": "CLM700362",
+"dx": "I10",
+"amt": 1233,
+"payer": "MEDI"
+},
+{
+"id": "CLM700363",
+"dx": "N179",
+"amt": 394.05,
+"payer": "BLUE"
+},
+{
+"id": "CLM700364",
+"dx": "Z0000",
+"amt": 896.04,
+"payer": "SELF"
+},
+{
+"id": "CLM700365",
+"dx": "N179",
+"amt": 801.96,
+"payer": "AETN"
+},
+{
+"id": "CLM700366",
+"dx": "J449",
+"amt": 1537,
+"payer": "MEDI"
+},
+{
+"id": "CLM700368",
+"dx": "J449",
+"amt": 2076,
+"payer": "AETN"
+},
+{
+"id": "CLM700369",
+"dx": "J189",
+"amt": 1540,
+"payer": "SELF"
+},
+{
+"id": "CLM700370",
+"dx": "I5022",
+"amt": 472.58,
+"payer": "MEDI"
+},
+{
+"id": "CLM700371",
+"dx": "E119",
+"amt": 708.83,
+"payer": "BLUE"
+},
+{
+"id": "CLM700373",
+"dx": "J449",
+"amt": 3591,
+"payer": "MEDI"
+},
+{
+"id": "CLM700374",
+"dx": "J449",
+"amt": 1424,
+"payer": "SELF"
+},
+{
+"id": "CLM700375",
+"dx": "I10",
+"amt": 803.58,
+"payer": "MEDI"
+},
+{
+"id": "CLM700376",
+"dx": "C61",
+"amt": 110.85,
+"payer": "MEDI"
+},
+{
+"id": "CLM700377",
+"dx": "A419",
+"amt": 655.51,
+"payer": "MEDI"
+},
+{
+"id": "CLM700378",
+"dx": "I10",
+"amt": 96.0,
+"payer": "BLUE"
+},
+{
+"id": "CLM700379",
+"dx": "I5022",
+"amt": 214.55,
+"payer": "AETN"
+},
+{
+"id": "CLM700380",
+"dx": "I10",
+"amt": 841.91,
+"payer": "BLUE"
+},
+{
+"id": "CLM700381",
+"dx": "A419",
+"amt": 935.99,
+"payer": "SELF"
+},
+{
+"id": "CLM700382",
+"dx": "J189",
+"amt": 515.09,
+"payer": "SELF"
+},
+{
+"id": "CLM700383",
+"dx": "I10",
+"amt": 545.65,
+"payer": "AETN"
+},
+{
+"id": "CLM700385",
+"dx": "N179",
+"amt": 1540,
+"payer": "AETN"
+},
+{
+"id": "CLM700386",
+"dx": "Z0000",
+"amt": 459.54,
+"payer": "SELF"
+},
+{
+"id": "CLM700387",
+"dx": "Z0000",
+"amt": 1461,
+"payer": "BLUE"
+},
+{
+"id": "CLM700388",
+"dx": "O80",
+"amt": 727.77,
+"payer": "AETN"
+},
+{
+"id": "CLM700389",
+"dx": "I5022",
+"amt": 3234,
+"payer": "AETN"
+},
+{
+"id": "CLM700391",
+"dx": "Z0000",
+"amt": 490.9,
+"payer": "AETN"
+},
+{
+"id": "CLM700393",
+"dx": "I10",
+"amt": 3344,
+"payer": "AETN"
+},
+{
+"id": "CLM700394",
+"dx": "A419",
+"amt": 702.6,
+"payer": "MEDI"
+},
+{
+"id": "CLM700395",
+"dx": "J189",
+"amt": 353.3,
+"payer": "BLUE"
+},
+{
+"id": "CLM700396",
+"dx": "C61",
+"amt": 336.56,
+"payer": "BLUE"
+},
+{
+"id": "CLM700397",
+"dx": "O80",
+"amt": 397.6,
+"payer": "AETN"
+},
+{
+"id": "CLM700398",
+"dx": "J189",
+"amt": 87.0,
+"payer": "MEDI"
+},
+{
+"id": "CLM700400",
+"dx": "J189",
+"amt": 129.46,
+"payer": "BLUE"
+},
+{
+"id": "CLM700402",
+"dx": "J449",
+"amt": 351.38,
+"payer": "MEDI"
+},
+{
+"id": "CLM700404",
+"dx": "I5022",
+"amt": 779.44,
+"payer": "MEDI"
+},
+{
+"id": "CLM700406",
+"dx": "O80",
+"amt": 489.95,
+"payer": "SELF"
+},
+{
+"id": "CLM700407",
+"dx": "Z0000",
+"amt": 771.64,
+"payer": "AETN"
+},
+{
+"id": "CLM700408",
+"dx": "Z0000",
+"amt": 4515,
+"payer": "MEDI"
+},
+{
+"id": "CLM700409",
+"dx": "O80",
+"amt": 626.75,
+"payer": "AETN"
+},
+{
+"id": "CLM700410",
+"dx": "N179",
+"amt": 2805,
+"payer": "MEDI"
+},
+{
+"id": "CLM700411",
+"dx": "O80",
+"amt": 552.44,
+"payer": "SELF"
+},
+{
+"id": "CLM700412",
+"dx": "J449",
+"amt": 957.8,
+"payer": "BLUE"
+},
+{
+"id": "CLM700414",
+"dx": "I5022",
+"amt": 204.03,
+"payer": "MEDI"
+},
+{
+"id": "CLM700415",
+"dx": "A419",
+"amt": 168.39,
+"payer": "AETN"
+},
+{
+"id": "CLM700416",
+"dx": "C61",
+"amt": 903.81,
+"payer": "BLUE"
+},
+{
+"id": "CLM700417",
+"dx": "E119",
+"amt": 5208,
+"payer": "AETN"
+},
+{
+"id": "CLM700420",
+"dx": "Z0000",
+"amt": 706.93,
+"payer": "MEDI"
+},
+{
+"id": "CLM700421",
+"dx": "J449",
+"amt": 612.5,
+"payer": "BLUE"
+},
+{
+"id": "CLM700423",
+"dx": "I5022",
+"amt": 5074,
+"payer": "BLUE"
+},
+{
+"id": "CLM700424",
+"dx": "C61",
+"amt": 3448,
+"payer": "BLUE"
+},
+{
+"id": "CLM700425",
+"dx": "J449",
+"amt": 1585,
+"payer": "SELF"
+},
+{
+"id": "CLM700426",
+"dx": "J449",
+"amt": 1276,
+"payer": "MEDI"
+},
+{
+"id": "CLM700427",
+"dx": "I10",
+"amt": 217.96,
+"payer": "MEDI"
+},
+{
+"id": "CLM700429",
+"dx": "Z0000",
+"amt": 218.83,
+"payer": "SELF"
+},
+{
+"id": "CLM700430",
+"dx": "E119",
+"amt": 244.99,
+"payer": "BLUE"
+},
+{
+"id": "CLM700431",
+"dx": "Z0000",
+"amt": 1501,
+"payer": "MEDI"
+},
+{
+"id": "CLM700432",
+"dx": "I5022",
+"amt": 211.58,
+"payer": "SELF"
+},
+{
+"id": "CLM700434",
+"dx": "C61",
+"amt": 1277,
+"payer": "MEDI"
+},
+{
+"id": "CLM700435",
+"dx": "E119",
+"amt": 269.02,
+"payer": "AETN"
+},
+{
+"id": "CLM700436",
+"dx": "I5022",
+"amt": 7919,
+"payer": "MEDI"
+},
+{
+"id": "CLM700437",
+"dx": "Z0000",
+"amt": 158.45,
+"payer": "AETN"
+},
+{
+"id": "CLM700440",
+"dx": "J449",
+"amt": 550.61,
+"payer": "BLUE"
+},
+{
+"id": "CLM700441",
+"dx": "E119",
+"amt": 574.48,
+"payer": "MEDI"
+},
+{
+"id": "CLM700443",
+"dx": "J189",
+"amt": 198.38,
+"payer": "MEDI"
+},
+{
+"id": "CLM700444",
+"dx": "Z0000",
+"amt": 1225,
+"payer": "SELF"
+},
+{
+"id": "CLM700445",
+"dx": "A419",
+"amt": 437.33,
+"payer": "MEDI"
+},
+{
+"id": "CLM700446",
+"dx": "A419",
+"amt": 1881,
+"payer": "MEDI"
+},
+{
+"id": "CLM700449",
+"dx": "J449",
+"amt": 633.51,
+"payer": "BLUE"
+},
+{
+"id": "CLM700451",
+"dx": "J449",
+"amt": 88.15,
+"payer": "MEDI"
+},
+{
+"id": "CLM700452",
+"dx": "I10",
+"amt": 866.79,
+"payer": "MEDI"
+},
+{
+"id": "CLM700453",
+"dx": "O80",
+"amt": 1475,
+"payer": "BLUE"
+},
+{
+"id": "CLM700455",
+"dx": "A419",
+"amt": 1848,
+"payer": "MEDI"
+},
+{
+"id": "CLM700456",
+"dx": "Z0000",
+"amt": 586.56,
+"payer": "MEDI"
+},
+{
+"id": "CLM700457",
+"dx": "Z0000",
+"amt": 167.28,
+"payer": "SELF"
+},
+{
+"id": "CLM700458",
+"dx": "J449",
+"amt": 374.78,
+"payer": "BLUE"
+},
+{
+"id": "CLM700459",
+"dx": "I10",
+"amt": 325.99,
+"payer": "AETN"
+},
+{
+"id": "CLM700460",
+"dx": "J189",
+"amt": 512.65,
+"payer": "SELF"
+},
+{
+"id": "CLM700461",
+"dx": "I5022",
+"amt": 1067,
+"payer": "MEDI"
+},
+{
+"id": "CLM700462",
+"dx": "A419",
+"amt": 1307,
+"payer": "SELF"
+},
+{
+"id": "CLM700463",
+"dx": "A419",
+"amt": 3099,
+"payer": "AETN"
+},
+{
+"id": "CLM700464",
+"dx": "O80",
+"amt": 1924,
+"payer": "AETN"
+},
+{
+"id": "CLM700465",
+"dx": "Z0000",
+"amt": 1445,
+"payer": "AETN"
+},
+{
+"id": "CLM700466",
+"dx": "N179",
+"amt": 1793,
+"payer": "BLUE"
+},
+{
+"id": "CLM700467",
+"dx": "C61",
+"amt": 829.81,
+"payer": "AETN"
+},
+{
+"id": "CLM700468",
+"dx": "J449",
+"amt": 731.04,
+"payer": "MEDI"
+},
+{
+"id": "CLM700469",
+"dx": "O80",
+"amt": 440.66,
+"payer": "MEDI"
+},
+{
+"id": "CLM700472",
+"dx": "I10",
+"amt": 3550,
+"payer": "SELF"
+},
+{
+"id": "CLM700473",
+"dx": "I5022",
+"amt": 255.83,
+"payer": "MEDI"
+},
+{
+"id": "CLM700475",
+"dx": "Z0000",
+"amt": 863.27,
+"payer": "SELF"
+},
+{
+"id": "CLM700478",
+"dx": "A419",
+"amt": 166.89,
+"payer": "SELF"
+},
+{
+"id": "CLM700479",
+"dx": "J189",
+"amt": 712.14,
+"payer": "SELF"
+},
+{
+"id": "CLM700480",
+"dx": "I10",
+"amt": 2399,
+"payer": "AETN"
+},
+{
+"id": "CLM700481",
+"dx": "Z0000",
+"amt": 606.78,
+"payer": "AETN"
+},
+{
+"id": "CLM700483",
+"dx": "C61",
+"amt": 361.37,
+"payer": "BLUE"
+},
+{
+"id": "CLM700484",
+"dx": "J449",
+"amt": 1519,
+"payer": "MEDI"
+},
+{
+"id": "CLM700485",
+"dx": "A419",
+"amt": 422.06,
+"payer": "AETN"
+},
+{
+"id": "CLM700486",
+"dx": "C61",
+"amt": 1895,
+"payer": "MEDI"
+},
+{
+"id": "CLM700487",
+"dx": "E119",
+"amt": 1847,
+"payer": "AETN"
+},
+{
+"id": "CLM700488",
+"dx": "J189",
+"amt": 662.53,
+"payer": "SELF"
+},
+{
+"id": "CLM700489",
+"dx": "I10",
+"amt": 675.28,
+"payer": "MEDI"
+},
+{
+"id": "CLM700490",
+"dx": "N179",
+"amt": 1646,
+"payer": "AETN"
+},
+{
+"id": "CLM700491",
+"dx": "Z0000",
+"amt": 257.05,
+"payer": "AETN"
+},
+{
+"id": "CLM700492",
+"dx": "I10",
+"amt": 1294,
+"payer": "MEDI"
+},
+{
+"id": "CLM700493",
+"dx": "E119",
+"amt": 26.74,
+"payer": "MEDI"
+},
+{
+"id": "CLM700494",
+"dx": "I5022",
+"amt": 168.18,
+"payer": "MEDI"
+},
+{
+"id": "CLM700495",
+"dx": "I10",
+"amt": 1868,
+"payer": "BLUE"
+},
+{
+"id": "CLM700496",
+"dx": "Z0000",
+"amt": 1564,
+"payer": "AETN"
+},
+{
+"id": "CLM700497",
+"dx": "C61",
+"amt": 1683,
+"payer": "SELF"
+},
+{
+"id": "CLM700498",
+"dx": "O80",
+"amt": 440.98,
+"payer": "AETN"
+},
+{
+"id": "CLM700499",
+"dx": "Z0000",
+"amt": 3094,
+"payer": "AETN"
+},
+{
+"id": "CLM700500",
+"dx": "A419",
+"amt": 167.73,
+"payer": "AETN"
+},
+{
+"id": "CLM700501",
+"dx": "E119",
+"amt": 2083,
+"payer": "MEDI"
+},
+{
+"id": "CLM700502",
+"dx": "I5022",
+"amt": 121.6,
+"payer": "BLUE"
+},
+{
+"id": "CLM700503",
+"dx": "N179",
+"amt": 794.58,
+"payer": "SELF"
+},
+{
+"id": "CLM700505",
+"dx": "N179",
+"amt": 1240,
+"payer": "SELF"
+},
+{
+"id": "CLM700506",
+"dx": "O80",
+"amt": 315.05,
+"payer": "AETN"
+},
+{
+"id": "CLM700507",
+"dx": "A419",
+"amt": 573.35,
+"payer": "MEDI"
+},
+{
+"id": "CLM700508",
+"dx": "N179",
+"amt": 844.6,
+"payer": "SELF"
+},
+{
+"id": "CLM700509",
+"dx": "Z0000",
+"amt": 1313,
+"payer": "MEDI"
+},
+{
+"id": "CLM700510",
+"dx": "E119",
+"amt": 1577,
+"payer": "BLUE"
+},
+{
+"id": "CLM700511",
+"dx": "E119",
+"amt": 350.82,
+"payer": "AETN"
+},
+{
+"id": "CLM700512",
+"dx": "O80",
+"amt": 309.61,
+"payer": "BLUE"
+},
+{
+"id": "CLM700513",
+"dx": "I10",
+"amt": 469.78,
+"payer": "MEDI"
+},
+{
+"id": "CLM700514",
+"dx": "J449",
+"amt": 736.26,
+"payer": "MEDI"
+},
+{
+"id": "CLM700517",
+"dx": "I10",
+"amt": 233.88,
+"payer": "BLUE"
+},
+{
+"id": "CLM700518",
+"dx": "J189",
+"amt": 369.43,
+"payer": "BLUE"
+},
+{
+"id": "CLM700519",
+"dx": "N179",
+"amt": 702.61,
+"payer": "AETN"
+},
+{
+"id": "CLM700520",
+"dx": "J189",
+"amt": 158.26,
+"payer": "MEDI"
+},
+{
+"id": "CLM700521",
+"dx": "J449",
+"amt": 160.48,
+"payer": "SELF"
+},
+{
+"id": "CLM700522",
+"dx": "Z0000",
+"amt": 804.94,
+"payer": "MEDI"
+},
+{
+"id": "CLM700523",
+"dx": "J189",
+"amt": 577.3,
+"payer": "MEDI"
+},
+{
+"id": "CLM700524",
+"dx": "N179",
+"amt": 429.84,
+"payer": "SELF"
+},
+{
+"id": "CLM700525",
+"dx": "E119",
+"amt": 258.41,
+"payer": "SELF"
+},
+{
+"id": "CLM700526",
+"dx": "N179",
+"amt": 164.51,
+"payer": "MEDI"
+},
+{
+"id": "CLM700528",
+"dx": "A419",
+"amt": 120.59,
+"payer": "MEDI"
+},
+{
+"id": "CLM700529",
+"dx": "Z0000",
+"amt": 1198,
+"payer": "SELF"
+},
+{
+"id": "CLM700530",
+"dx": "I10",
+"amt": 2188,
+"payer": "MEDI"
+},
+{
+"id": "CLM700532",
+"dx": "A419",
+"amt": 1950,
+"payer": "BLUE"
+},
+{
+"id": "CLM700534",
+"dx": "J449",
+"amt": 1632,
+"payer": "MEDI"
+},
+{
+"id": "CLM700535",
+"dx": "N179",
+"amt": 825.1,
+"payer": "SELF"
+},
+{
+"id": "CLM700536",
+"dx": "A419",
+"amt": 304.31,
+"payer": "BLUE"
+},
+{
+"id": "CLM700539",
+"dx": "I10",
+"amt": 127.86,
+"payer": "SELF"
+},
+{
+"id": "CLM700541",
+"dx": "I5022",
+"amt": 1338,
+"payer": "BLUE"
+},
+{
+"id": "CLM700542",
+"dx": "J449",
+"amt": 158.94,
+"payer": "SELF"
+},
+{
+"id": "CLM700545",
+"dx": "O80",
+"amt": 469.72,
+"payer": "MEDI"
+},
+{
+"id": "CLM700546",
+"dx": "A419",
+"amt": 227.01,
+"payer": "AETN"
+},
+{
+"id": "CLM700548",
+"dx": "Z0000",
+"amt": 199.93,
+"payer": "BLUE"
+},
+{
+"id": "CLM700549",
+"dx": "O80",
+"amt": 1593,
+"payer": "BLUE"
+},
+{
+"id": "CLM700550",
+"dx": "I5022",
+"amt": 508.78,
+"payer": "AETN"
+},
+{
+"id": "CLM700552",
+"dx": "J189",
+"amt": 1060,
+"payer": "SELF"
+},
+{
+"id": "CLM700556",
+"dx": "J449",
+"amt": 273.11,
+"payer": "MEDI"
+},
+{
+"id": "CLM700558",
+"dx": "J449",
+"amt": 1040,
+"payer": "MEDI"
+},
+{
+"id": "CLM700559",
+"dx": "I5022",
+"amt": 168.36,
+"payer": "AETN"
+},
+{
+"id": "CLM700560",
+"dx": "I5022",
+"amt": 3176,
+"payer": "MEDI"
+},
+{
+"id": "CLM700562",
+"dx": "I5022",
+"amt": 3219,
+"payer": "SELF"
+},
+{
+"id": "CLM700563",
+"dx": "I5022",
+"amt": 1036,
+"payer": "MEDI"
+},
+{
+"id": "CLM700564",
+"dx": "I5022",
+"amt": 1061,
+"payer": "BLUE"
+},
+{
+"id": "CLM700566",
+"dx": "O80",
+"amt": 154.38,
+"payer": "MEDI"
+},
+{
+"id": "CLM700567",
+"dx": "J189",
+"amt": 485.19,
+"payer": "BLUE"
+},
+{
+"id": "CLM700568",
+"dx": "J189",
+"amt": 1131,
+"payer": "MEDI"
+},
+{
+"id": "CLM700570",
+"dx": "N179",
+"amt": 225.9,
+"payer": "AETN"
+},
+{
+"id": "CLM700571",
+"dx": "I10",
+"amt": 562.36,
+"payer": "MEDI"
+},
+{
+"id": "CLM700572",
+"dx": "A419",
+"amt": 1243,
+"payer": "AETN"
+},
+{
+"id": "CLM700573",
+"dx": "J189",
+"amt": 1004,
+"payer": "SELF"
+},
+{
+"id": "CLM700574",
+"dx": "A419",
+"amt": 395.79,
+"payer": "MEDI"
+},
+{
+"id": "CLM700575",
+"dx": "N179",
+"amt": 1186,
+"payer": "SELF"
+},
+{
+"id": "CLM700576",
+"dx": "E119",
+"amt": 1177,
+"payer": "BLUE"
+},
+{
+"id": "CLM700577",
+"dx": "Z0000",
+"amt": 160.11,
+"payer": "MEDI"
+},
+{
+"id": "CLM700578",
+"dx": "I10",
+"amt": 971.87,
+"payer": "MEDI"
+},
+{
+"id": "CLM700580",
+"dx": "J189",
+"amt": 541.23,
+"payer": "BLUE"
+},
+{
+"id": "CLM700581",
+"dx": "J449",
+"amt": 1166,
+"payer": "SELF"
+},
+{
+"id": "CLM700582",
+"dx": "I10",
+"amt": 248.66,
+"payer": "MEDI"
+},
+{
+"id": "CLM700583",
+"dx": "I5022",
+"amt": 1448,
+"payer": "MEDI"
+},
+{
+"id": "CLM700584",
+"dx": "J189",
+"amt": 3312,
+"payer": "BLUE"
+},
+{
+"id": "CLM700585",
+"dx": "I5022",
+"amt": 583.34,
+"payer": "AETN"
+},
+{
+"id": "CLM700586",
+"dx": "A419",
+"amt": 117.41,
+"payer": "MEDI"
+},
+{
+"id": "CLM700587",
+"dx": "O80",
+"amt": 1228,
+"payer": "AETN"
+},
+{
+"id": "CLM700588",
+"dx": "Z0000",
+"amt": 573.92,
+"payer": "SELF"
+},
+{
+"id": "CLM700590",
+"dx": "I5022",
+"amt": 986.68,
+"payer": "SELF"
+},
+{
+"id": "CLM700591",
+"dx": "O80",
+"amt": 2704,
+"payer": "SELF"
+},
+{
+"id": "CLM700592",
+"dx": "I5022",
+"amt": 1186,
+"payer": "BLUE"
+},
+{
+"id": "CLM700594",
+"dx": "I10",
+"amt": 343.69,
+"payer": "SELF"
+},
+{
+"id": "CLM700595",
+"dx": "A419",
+"amt": 944.68,
+"payer": "AETN"
+},
+{
+"id": "CLM700596",
+"dx": "C61",
+"amt": 788.22,
+"payer": "BLUE"
+},
+{
+"id": "CLM700597",
+"dx": "J189",
+"amt": 1680,
+"payer": "AETN"
+},
+{
+"id": "CLM700599",
+"dx": "E119",
+"amt": 1074,
+"payer": "SELF"
+},
+{
+"id": "CLM700600",
+"dx": "Z0000",
+"amt": 609.38,
+"payer": "MEDI"
+},
+{
+"id": "CLM700601",
+"dx": "J189",
+"amt": 413.67,
+"payer": "AETN"
+},
+{
+"id": "CLM700602",
+"dx": "N179",
+"amt": 2842,
+"payer": "MEDI"
+},
+{
+"id": "CLM700603",
+"dx": "E119",
+"amt": 283.82,
+"payer": "BLUE"
+},
+{
+"id": "CLM700604",
+"dx": "I5022",
+"amt": 158.36,
+"payer": "SELF"
+},
+{
+"id": "CLM700605",
+"dx": "I10",
+"amt": 5021,
+"payer": "MEDI"
+},
+{
+"id": "CLM700606",
+"dx": "J189",
+"amt": 468.68,
+"payer": "BLUE"
+},
+{
+"id": "CLM700607",
+"dx": "J189",
+"amt": 331.77,
+"payer": "MEDI"
+},
+{
+"id": "CLM700608",
+"dx": "I10",
+"amt": 15323,
+"payer": "MEDI"
+},
+{
+"id": "CLM700609",
+"dx": "A419",
+"amt": 1066,
+"payer": "MEDI"
+},
+{
+"id": "CLM700610",
+"dx": "I5022",
+"amt": 100.97,
+"payer": "SELF"
+},
+{
+"id": "CLM700611",
+"dx": "E119",
+"amt": 901.38,
+"payer": "BLUE"
+},
+{
+"id": "CLM700612",
+"dx": "Z0000",
+"amt": 1013,
+"payer": "MEDI"
+},
+{
+"id": "CLM700614",
+"dx": "A419",
+"amt": 351.01,
+"payer": "BLUE"
+},
+{
+"id": "CLM700615",
+"dx": "I5022",
+"amt": 752.91,
+"payer": "MEDI"
+},
+{
+"id": "CLM700616",
+"dx": "J189",
+"amt": 627.0,
+"payer": "AETN"
+},
+{
+"id": "CLM700617",
+"dx": "N179",
+"amt": 2139,
+"payer": "MEDI"
+},
+{
+"id": "CLM700618",
+"dx": "E119",
+"amt": 470.72,
+"payer": "MEDI"
+},
+{
+"id": "CLM700619",
+"dx": "O80",
+"amt": 855.32,
+"payer": "MEDI"
+},
+{
+"id": "CLM700621",
+"dx": "J449",
+"amt": 650.27,
+"payer": "BLUE"
+},
+{
+"id": "CLM700622",
+"dx": "C61",
+"amt": 388.33,
+"payer": "MEDI"
+},
+{
+"id": "CLM700623",
+"dx": "C61",
+"amt": 1070,
+"payer": "MEDI"
+},
+{
+"id": "CLM700624",
+"dx": "O80",
+"amt": 707.4,
+"payer": "MEDI"
+},
+{
+"id": "CLM700625",
+"dx": "A419",
+"amt": 615.59,
+"payer": "BLUE"
+},
+{
+"id": "CLM700626",
+"dx": "E119",
+"amt": 1040,
+"payer": "MEDI"
+},
+{
+"id": "CLM700627",
+"dx": "J189",
+"amt": 1511,
+"payer": "SELF"
+},
+{
+"id": "CLM700628",
+"dx": "Z0000",
+"amt": 324.93,
+"payer": "BLUE"
+},
+{
+"id": "CLM700630",
+"dx": "J449",
+"amt": 1637,
+"payer": "SELF"
+},
+{
+"id": "CLM700632",
+"dx": "A419",
+"amt": 4112,
+"payer": "MEDI"
+},
+{
+"id": "CLM700633",
+"dx": "N179",
+"amt": 167.52,
+"payer": "AETN"
+},
+{
+"id": "CLM700634",
+"dx": "J449",
+"amt": 860.19,
+"payer": "MEDI"
+},
+{
+"id": "CLM700635",
+"dx": "I10",
+"amt": 417.11,
+"payer": "BLUE"
+},
+{
+"id": "CLM700636",
+"dx": "J189",
+"amt": 218.56,
+"payer": "MEDI"
+},
+{
+"id": "CLM700637",
+"dx": "A419",
+"amt": 2202,
+"payer": "BLUE"
+},
+{
+"id": "CLM700638",
+"dx": "Z0000",
+"amt": 1025,
+"payer": "AETN"
+},
+{
+"id": "CLM700639",
+"dx": "E119",
+"amt": 633.03,
+"payer": "BLUE"
+},
+{
+"id": "CLM700640",
+"dx": "I10",
+"amt": 733.26,
+"payer": "AETN"
+},
+{
+"id": "CLM700641",
+"dx": "Z0000",
+"amt": 1789,
+"payer": "MEDI"
+},
+{
+"id": "CLM700644",
+"dx": "J189",
+"amt": 1770,
+"payer": "MEDI"
+},
+{
+"id": "CLM700645",
+"dx": "J189",
+"amt": 1078,
+"payer": "BLUE"
+},
+{
+"id": "CLM700646",
+"dx": "J449",
+"amt": 610.25,
+"payer": "BLUE"
+},
+{
+"id": "CLM700647",
+"dx": "I5022",
+"amt": 496.46,
+"payer": "MEDI"
+},
+{
+"id": "CLM700648",
+"dx": "J189",
+"amt": 1002,
+"payer": "MEDI"
+},
+{
+"id": "CLM700649",
+"dx": "O80",
+"amt": 139.39,
+"payer": "SELF"
+},
+{
+"id": "CLM700650",
+"dx": "I5022",
+"amt": 1924,
+"payer": "SELF"
+},
+{
+"id": "CLM700651",
+"dx": "E119",
+"amt": 391.7,
+"payer": "BLUE"
+},
+{
+"id": "CLM700652",
+"dx": "E119",
+"amt": 1065,
+"payer": "MEDI"
+},
+{
+"id": "CLM700653",
+"dx": "O80",
+"amt": 1065,
+"payer": "AETN"
+},
+{
+"id": "CLM700654",
+"dx": "J449",
+"amt": 821.84,
+"payer": "MEDI"
+},
+{
+"id": "CLM700655",
+"dx": "J449",
+"amt": 635.56,
+"payer": "BLUE"
+},
+{
+"id": "CLM700656",
+"dx": "E119",
+"amt": 1404,
+"payer": "SELF"
+},
+{
+"id": "CLM700657",
+"dx": "Z0000",
+"amt": 1622,
+"payer": "BLUE"
+},
+{
+"id": "CLM700658",
+"dx": "C61",
+"amt": 102.72,
+"payer": "MEDI"
+},
+{
+"id": "CLM700659",
+"dx": "J189",
+"amt": 12039,
+"payer": "SELF"
+},
+{
+"id": "CLM700660",
+"dx": "Z0000",
+"amt": 65.97,
+"payer": "MEDI"
+},
+{
+"id": "CLM700662",
+"dx": "N179",
+"amt": 2008,
+"payer": "SELF"
+},
+{
+"id": "CLM700663",
+"dx": "Z0000",
+"amt": 599.02,
+"payer": "SELF"
+},
+{
+"id": "CLM700664",
+"dx": "Z0000",
+"amt": 2499,
+"payer": "BLUE"
+},
+{
+"id": "CLM700665",
+"dx": "I10",
+"amt": 882.1,
+"payer": "BLUE"
+},
+{
+"id": "CLM700666",
+"dx": "I10",
+"amt": 784.28,
+"payer": "AETN"
+},
+{
+"id": "CLM700668",
+"dx": "N179",
+"amt": 5268,
+"payer": "MEDI"
+},
+{
+"id": "CLM700669",
+"dx": "A419",
+"amt": 681.06,
+"payer": "AETN"
+},
+{
+"id": "CLM700672",
+"dx": "A419",
+"amt": 1291,
+"payer": "MEDI"
+},
+{
+"id": "CLM700673",
+"dx": "Z0000",
+"amt": 48.2,
+"payer": "SELF"
+},
+{
+"id": "CLM700674",
+"dx": "I5022",
+"amt": 679.32,
+"payer": "SELF"
+},
+{
+"id": "CLM700675",
+"dx": "A419",
+"amt": 184.11,
+"payer": "SELF"
+},
+{
+"id": "CLM700676",
+"dx": "C61",
+"amt": 2416,
+"payer": "MEDI"
+},
+{
+"id": "CLM700677",
+"dx": "N179",
+"amt": 1850,
+"payer": "MEDI"
+},
+{
+"id": "CLM700678",
+"dx": "O80",
+"amt": 429.43,
+"payer": "SELF"
+},
+{
+"id": "CLM700679",
+"dx": "A419",
+"amt": 3346,
+"payer": "MEDI"
+},
+{
+"id": "CLM700680",
+"dx": "A419",
+"amt": 1322,
+"payer": "MEDI"
+},
+{
+"id": "CLM700681",
+"dx": "N179",
+"amt": 5911,
+"payer": "AETN"
+},
+{
+"id": "CLM700682",
+"dx": "I10",
+"amt": 4504,
+"payer": "BLUE"
+},
+{
+"id": "CLM700683",
+"dx": "I10",
+"amt": 3163,
+"payer": "AETN"
+},
+{
+"id": "CLM700684",
+"dx": "A419",
+"amt": 124.77,
+"payer": "BLUE"
+},
+{
+"id": "CLM700685",
+"dx": "N179",
+"amt": 1156,
+"payer": "MEDI"
+},
+{
+"id": "CLM700686",
+"dx": "J189",
+"amt": 833.27,
+"payer": "SELF"
+},
+{
+"id": "CLM700687",
+"dx": "E119",
+"amt": 781.17,
+"payer": "SELF"
+},
+{
+"id": "CLM700688",
+"dx": "J189",
+"amt": 362.65,
+"payer": "BLUE"
+},
+{
+"id": "CLM700689",
+"dx": "O80",
+"amt": 438.3,
+"payer": "AETN"
+},
+{
+"id": "CLM700690",
+"dx": "E119",
+"amt": 2251,
+"payer": "SELF"
+},
+{
+"id": "CLM700691",
+"dx": "J449",
+"amt": 1393,
+"payer": "AETN"
+},
+{
+"id": "CLM700693",
+"dx": "C61",
+"amt": 385.91,
+"payer": "SELF"
+},
+{
+"id": "CLM700694",
+"dx": "Z0000",
+"amt": 2861,
+"payer": "BLUE"
+},
+{
+"id": "CLM700695",
+"dx": "J189",
+"amt": 51.95,
+"payer": "MEDI"
+},
+{
+"id": "CLM700696",
+"dx": "C61",
+"amt": 2528,
+"payer": "MEDI"
+},
+{
+"id": "CLM700697",
+"dx": "A419",
+"amt": 217.4,
+"payer": "MEDI"
+},
+{
+"id": "CLM700699",
+"dx": "A419",
+"amt": 366.6,
+"payer": "BLUE"
+},
+{
+"id": "CLM700701",
+"dx": "O80",
+"amt": 274.9,
+"payer": "MEDI"
+},
+{
+"id": "CLM700702",
+"dx": "Z0000",
+"amt": 715.4,
+"payer": "SELF"
+},
+{
+"id": "CLM700703",
+"dx": "N179",
+"amt": 4938,
+"payer": "AETN"
+},
+{
+"id": "CLM700704",
+"dx": "J449",
+"amt": 4847,
+"payer": "MEDI"
+},
+{
+"id": "CLM700706",
+"dx": "J189",
+"amt": 830.99,
+"payer": "MEDI"
+},
+{
+"id": "CLM700707",
+"dx": "Z0000",
+"amt": 798.84,
+"payer": "AETN"
+},
+{
+"id": "CLM700708",
+"dx": "I5022",
+"amt": 639.49,
+"payer": "BLUE"
+},
+{
+"id": "CLM700709",
+"dx": "E119",
+"amt": 484.75,
+"payer": "SELF"
+},
+{
+"id": "CLM700710",
+"dx": "Z0000",
+"amt": 97.6,
+"payer": "AETN"
+},
+{
+"id": "CLM700711",
+"dx": "I5022",
+"amt": 1838,
+"payer": "AETN"
+},
+{
+"id": "CLM700712",
+"dx": "N179",
+"amt": 2975,
+"payer": "SELF"
+},
+{
+"id": "CLM700714",
+"dx": "I10",
+"amt": 947.8,
+"payer": "AETN"
+},
+{
+"id": "CLM700715",
+"dx": "C61",
+"amt": 181.5,
+"payer": "BLUE"
+},
+{
+"id": "CLM700716",
+"dx": "A419",
+"amt": 146.31,
+"payer": "MEDI"
+},
+{
+"id": "CLM700717",
+"dx": "I5022",
+"amt": 1673,
+"payer": "MEDI"
+},
+{
+"id": "CLM700718",
+"dx": "N179",
+"amt": 1131,
+"payer": "BLUE"
+},
+{
+"id": "CLM700719",
+"dx": "J449",
+"amt": 357.39,
+"payer": "SELF"
+},
+{
+"id": "CLM700720",
+"dx": "I10",
+"amt": 301.33,
+"payer": "BLUE"
+},
+{
+"id": "CLM700721",
+"dx": "E119",
+"amt": 3970,
+"payer": "AETN"
+},
+{
+"id": "CLM700722",
+"dx": "Z0000",
+"amt": 153.51,
+"payer": "MEDI"
+},
+{
+"id": "CLM700723",
+"dx": "I5022",
+"amt": 830.02,
+"payer": "AETN"
+},
+{
+"id": "CLM700724",
+"dx": "O80",
+"amt": 645.51,
+"payer": "BLUE"
+},
+{
+"id": "CLM700725",
+"dx": "I10",
+"amt": 577.56,
+"payer": "BLUE"
+},
+{
+"id": "CLM700726",
+"dx": "O80",
+"amt": 907.7,
+"payer": "MEDI"
+},
+{
+"id": "CLM700727",
+"dx": "Z0000",
+"amt": 745.42,
+"payer": "SELF"
+},
+{
+"id": "CLM700729",
+"dx": "A419",
+"amt": 374.52,
+"payer": "BLUE"
+},
+{
+"id": "CLM700730",
+"dx": "Z0000",
+"amt": 6135,
+"payer": "AETN"
+},
+{
+"id": "CLM700731",
+"dx": "E119",
+"amt": 745.19,
+"payer": "MEDI"
+},
+{
+"id": "CLM700733",
+"dx": "I10",
+"amt": 354.1,
+"payer": "MEDI"
+},
+{
+"id": "CLM700734",
+"dx": "O80",
+"amt": 142.56,
+"payer": "AETN"
+},
+{
+"id": "CLM700735",
+"dx": "O80",
+"amt": 864.53,
+"payer": "BLUE"
+},
+{
+"id": "CLM700736",
+"dx": "N179",
+"amt": 70.01,
+"payer": "AETN"
+},
+{
+"id": "CLM700737",
+"dx": "E119",
+"amt": 6933,
+"payer": "BLUE"
+},
+{
+"id": "CLM700738",
+"dx": "E119",
+"amt": 132.35,
+"payer": "BLUE"
+},
+{
+"id": "CLM700739",
+"dx": "Z0000",
+"amt": 1340,
+"payer": "MEDI"
+},
+{
+"id": "CLM700740",
+"dx": "C61",
+"amt": 2329,
+"payer": "MEDI"
+},
+{
+"id": "CLM700741",
+"dx": "A419",
+"amt": 186.55,
+"payer": "MEDI"
+},
+{
+"id": "CLM700742",
+"dx": "C61",
+"amt": 586.83,
+"payer": "SELF"
+},
+{
+"id": "CLM700743",
+"dx": "A419",
+"amt": 633.61,
+"payer": "MEDI"
+},
+{
+"id": "CLM700744",
+"dx": "N179",
+"amt": 961.38,
+"payer": "MEDI"
+},
+{
+"id": "CLM700745",
+"dx": "A419",
+"amt": 4441,
+"payer": "MEDI"
+},
+{
+"id": "CLM700746",
+"dx": "J449",
+"amt": 1599,
+"payer": "AETN"
+},
+{
+"id": "CLM700747",
+"dx": "I5022",
+"amt": 129.51,
+"payer": "MEDI"
+},
+{
+"id": "CLM700749",
+"dx": "Z0000",
+"amt": 3168,
+"payer": "MEDI"
+},
+{
+"id": "CLM700750",
+"dx": "I10",
+"amt": 560.6,
+"payer": "SELF"
+},
+{
+"id": "CLM700751",
+"dx": "E119",
+"amt": 824.9,
+"payer": "MEDI"
+},
+{
+"id": "CLM700752",
+"dx": "J449",
+"amt": 3844,
+"payer": "BLUE"
+},
+{
+"id": "CLM700753",
+"dx": "E119",
+"amt": 162.96,
+"payer": "MEDI"
+},
+{
+"id": "CLM700754",
+"dx": "C61",
+"amt": 587.3,
+"payer": "AETN"
+},
+{
+"id": "CLM700755",
+"dx": "I5022",
+"amt": 8589,
+"payer": "MEDI"
+},
+{
+"id": "CLM700756",
+"dx": "I5022",
+"amt": 987.9,
+"payer": "AETN"
+},
+{
+"id": "CLM700757",
+"dx": "O80",
+"amt": 344.17,
+"payer": "SELF"
+},
+{
+"id": "CLM700758",
+"dx": "J189",
+"amt": 121.38,
+"payer": "AETN"
+},
+{
+"id": "CLM700759",
+"dx": "J449",
+"amt": 629.95,
+"payer": "MEDI"
+},
+{
+"id": "CLM700760",
+"dx": "J189",
+"amt": 288.25,
+"payer": "BLUE"
+},
+{
+"id": "CLM700761",
+"dx": "N179",
+"amt": 795.63,
+"payer": "SELF"
+},
+{
+"id": "CLM700762",
+"dx": "J449",
+"amt": 683.8,
+"payer": "MEDI"
+},
+{
+"id": "CLM700764",
+"dx": "N179",
+"amt": 1386,
+"payer": "BLUE"
+},
+{
+"id": "CLM700765",
+"dx": "J189",
+"amt": 1056,
+"payer": "MEDI"
+},
+{
+"id": "CLM700766",
+"dx": "Z0000",
+"amt": 265.31,
+"payer": "MEDI"
+},
+{
+"id": "CLM700768",
+"dx": "J189",
+"amt": 1153,
+"payer": "AETN"
+},
+{
+"id": "CLM700769",
+"dx": "Z0000",
+"amt": 1161,
+"payer": "BLUE"
+},
+{
+"id": "CLM700770",
+"dx": "A419",
+"amt": 449.62,
+"payer": "AETN"
+},
+{
+"id": "CLM700771",
+"dx": "A419",
+"amt": 296.11,
+"payer": "AETN"
+},
+{
+"id": "CLM700772",
+"dx": "I10",
+"amt": 921.19,
+"payer": "AETN"
+},
+{
+"id": "CLM700773",
+"dx": "E119",
+"amt": 445.86,
+"payer": "SELF"
+},
+{
+"id": "CLM700774",
+"dx": "A419",
+"amt": 235.56,
+"payer": "AETN"
+},
+{
+"id": "CLM700775",
+"dx": "Z0000",
+"amt": 427.17,
+"payer": "AETN"
+},
+{
+"id": "CLM700778",
+"dx": "I5022",
+"amt": 4083,
+"payer": "SELF"
+},
+{
+"id": "CLM700779",
+"dx": "I5022",
+"amt": 113.81,
+"payer": "MEDI"
+},
+{
+"id": "CLM700780",
+"dx": "I5022",
+"amt": 1331,
+"payer": "MEDI"
+},
+{
+"id": "CLM700782",
+"dx": "N179",
+"amt": 108.24,
+"payer": "MEDI"
+},
+{
+"id": "CLM700783",
+"dx": "I5022",
+"amt": 284.38,
+"payer": "SELF"
+},
+{
+"id": "CLM700784",
+"dx": "J189",
+"amt": 515.09,
+"payer": "MEDI"
+},
+{
+"id": "CLM700785",
+"dx": "C61",
+"amt": 260.1,
+"payer": "MEDI"
+},
+{
+"id": "CLM700786",
+"dx": "A419",
+"amt": 465.31,
+"payer": "MEDI"
+},
+{
+"id": "CLM700787",
+"dx": "J449",
+"amt": 2519,
+"payer": "SELF"
+},
+{
+"id": "CLM700791",
+"dx": "N179",
+"amt": 961.49,
+"payer": "MEDI"
+},
+{
+"id": "CLM700792",
+"dx": "N179",
+"amt": 1755,
+"payer": "MEDI"
+},
+{
+"id": "CLM700793",
+"dx": "J449",
+"amt": 602.01,
+"payer": "MEDI"
+},
+{
+"id": "CLM700794",
+"dx": "E119",
+"amt": 4004,
+"payer": "AETN"
+},
+{
+"id": "CLM700795",
+"dx": "Z0000",
+"amt": 839.17,
+"payer": "BLUE"
+},
+{
+"id": "CLM700796",
+"dx": "J189",
+"amt": 353.06,
+"payer": "MEDI"
+},
+{
+"id": "CLM700797",
+"dx": "O80",
+"amt": 274.39,
+"payer": "MEDI"
+},
+{
+"id": "CLM700798",
+"dx": "Z0000",
+"amt": 2351,
+"payer": "MEDI"
+},
+{
+"id": "CLM700799",
+"dx": "A419",
+"amt": 48.67,
+"payer": "SELF"
+},
+{
+"id": "CLM700800",
+"dx": "C61",
+"amt": 279.76,
+"payer": "MEDI"
+},
+{
+"id": "CLM700801",
+"dx": "N179",
+"amt": 3895,
+"payer": "MEDI"
+},
+{
+"id": "CLM700803",
+"dx": "Z0000",
+"amt": 377.84,
+"payer": "AETN"
+},
+{
+"id": "CLM700804",
+"dx": "O80",
+"amt": 2987,
+"payer": "AETN"
+},
+{
+"id": "CLM700806",
+"dx": "I10",
+"amt": 1420,
+"payer": "BLUE"
+},
+{
+"id": "CLM700809",
+"dx": "J189",
+"amt": 450.4,
+"payer": "MEDI"
+},
+{
+"id": "CLM700810",
+"dx": "I10",
+"amt": 68.44,
+"payer": "MEDI"
+},
+{
+"id": "CLM700811",
+"dx": "A419",
+"amt": 401.35,
+"payer": "AETN"
+},
+{
+"id": "CLM700812",
+"dx": "C61",
+"amt": 1134,
+"payer": "MEDI"
+},
+{
+"id": "CLM700814",
+"dx": "I5022",
+"amt": 661.51,
+"payer": "MEDI"
+},
+{
+"id": "CLM700815",
+"dx": "C61",
+"amt": 186.54,
+"payer": "BLUE"
+},
+{
+"id": "CLM700816",
+"dx": "O80",
+"amt": 373.31,
+"payer": "SELF"
+},
+{
+"id": "CLM700817",
+"dx": "I10",
+"amt": 140.83,
+"payer": "SELF"
+},
+{
+"id": "CLM700818",
+"dx": "I10",
+"amt": 74.74,
+"payer": "BLUE"
+},
+{
+"id": "CLM700819",
+"dx": "C61",
+"amt": 1827,
+"payer": "SELF"
+},
+{
+"id": "CLM700820",
+"dx": "C61",
+"amt": 140.28,
+"payer": "SELF"
+},
+{
+"id": "CLM700822",
+"dx": "O80",
+"amt": 91.28,
+"payer": "BLUE"
+},
+{
+"id": "CLM700823",
+"dx": "A419",
+"amt": 675.77,
+"payer": "AETN"
+},
+{
+"id": "CLM700824",
+"dx": "Z0000",
+"amt": 561.52,
+"payer": "AETN"
+},
+{
+"id": "CLM700825",
+"dx": "Z0000",
+"amt": 475.53,
+"payer": "AETN"
+},
+{
+"id": "CLM700826",
+"dx": "Z0000",
+"amt": 439.64,
+"payer": "AETN"
+},
+{
+"id": "CLM700827",
+"dx": "Z0000",
+"amt": 886.79,
+"payer": "MEDI"
+},
+{
+"id": "CLM700828",
+"dx": "Z0000",
+"amt": 523.06,
+"payer": "SELF"
+},
+{
+"id": "CLM700830",
+"dx": "C61",
+"amt": 1581,
+"payer": "MEDI"
+},
+{
+"id": "CLM700831",
+"dx": "N179",
+"amt": 214.63,
+"payer": "BLUE"
+},
+{
+"id": "CLM700832",
+"dx": "C61",
+"amt": 916.15,
+"payer": "MEDI"
+},
+{
+"id": "CLM700833",
+"dx": "N179",
+"amt": 442.97,
+"payer": "SELF"
+},
+{
+"id": "CLM700834",
+"dx": "O80",
+"amt": 415.74,
+"payer": "MEDI"
+},
+{
+"id": "CLM700835",
+"dx": "Z0000",
+"amt": 725.13,
+"payer": "BLUE"
+},
+{
+"id": "CLM700836",
+"dx": "N179",
+"amt": 498.17,
+"payer": "SELF"
+},
+{
+"id": "CLM700837",
+"dx": "C61",
+"amt": 122.64,
+"payer": "MEDI"
+},
+{
+"id": "CLM700838",
+"dx": "I10",
+"amt": 1667,
+"payer": "MEDI"
+},
+{
+"id": "CLM700839",
+"dx": "I10",
+"amt": 1806,
+"payer": "MEDI"
+},
+{
+"id": "CLM700840",
+"dx": "E119",
+"amt": 2255,
+"payer": "MEDI"
+},
+{
+"id": "CLM700842",
+"dx": "E119",
+"amt": 735.88,
+"payer": "SELF"
+},
+{
+"id": "CLM700843",
+"dx": "I10",
+"amt": 416.93,
+"payer": "AETN"
+},
+{
+"id": "CLM700844",
+"dx": "I5022",
+"amt": 182.84,
+"payer": "BLUE"
+},
+{
+"id": "CLM700845",
+"dx": "A419",
+"amt": 1051,
+"payer": "MEDI"
+},
+{
+"id": "CLM700846",
+"dx": "J189",
+"amt": 2246,
+"payer": "MEDI"
+},
+{
+"id": "CLM700847",
+"dx": "C61",
+"amt": 588.29,
+"payer": "MEDI"
+},
+{
+"id": "CLM700848",
+"dx": "A419",
+"amt": 2208,
+"payer": "SELF"
+},
+{
+"id": "CLM700850",
+"dx": "N179",
+"amt": 386.93,
+"payer": "BLUE"
+},
+{
+"id": "CLM700853",
+"dx": "E119",
+"amt": 1675,
+"payer": "AETN"
+},
+{
+"id": "CLM700854",
+"dx": "Z0000",
+"amt": 229.55,
+"payer": "MEDI"
+},
+{
+"id": "CLM700856",
+"dx": "A419",
+"amt": 1245,
+"payer": "BLUE"
+},
+{
+"id": "CLM700857",
+"dx": "A419",
+"amt": 1403,
+"payer": "SELF"
+},
+{
+"id": "CLM700858",
+"dx": "C61",
+"amt": 528.62,
+"payer": "SELF"
+},
+{
+"id": "CLM700860",
+"dx": "O80",
+"amt": 256.19,
+"payer": "AETN"
+},
+{
+"id": "CLM700861",
+"dx": "J449",
+"amt": 482.35,
+"payer": "BLUE"
+},
+{
+"id": "CLM700862",
+"dx": "N179",
+"amt": 366.67,
+"payer": "SELF"
+},
+{
+"id": "CLM700863",
+"dx": "I5022",
+"amt": 149.2,
+"payer": "AETN"
+},
+{
+"id": "CLM700864",
+"dx": "J189",
+"amt": 2571,
+"payer": "SELF"
+},
+{
+"id": "CLM700867",
+"dx": "J449",
+"amt": 122.73,
+"payer": "BLUE"
+},
+{
+"id": "CLM700868",
+"dx": "N179",
+"amt": 286.72,
+"payer": "MEDI"
+},
+{
+"id": "CLM700869",
+"dx": "J189",
+"amt": 798.84,
+"payer": "BLUE"
+},
+{
+"id": "CLM700870",
+"dx": "O80",
+"amt": 328.79,
+"payer": "BLUE"
+},
+{
+"id": "CLM700871",
+"dx": "J189",
+"amt": 844.25,
+"payer": "MEDI"
+},
+{
+"id": "CLM700872",
+"dx": "I10",
+"amt": 255.96,
+"payer": "AETN"
+},
+{
+"id": "CLM700873",
+"dx": "Z0000",
+"amt": 786.25,
+"payer": "MEDI"
+},
+{
+"id": "CLM700874",
+"dx": "C61",
+"amt": 63.22,
+"payer": "MEDI"
+},
+{
+"id": "CLM700875",
+"dx": "I5022",
+"amt": 7289,
+"payer": "BLUE"
+},
+{
+"id": "CLM700876",
+"dx": "I5022",
+"amt": 226.15,
+"payer": "MEDI"
+},
+{
+"id": "CLM700877",
+"dx": "O80",
+"amt": 394.79,
+"payer": "SELF"
+},
+{
+"id": "CLM700878",
+"dx": "A419",
+"amt": 2725,
+"payer": "AETN"
+},
+{
+"id": "CLM700879",
+"dx": "E119",
+"amt": 365.59,
+"payer": "AETN"
+},
+{
+"id": "CLM700880",
+"dx": "J449",
+"amt": 997.86,
+"payer": "MEDI"
+},
+{
+"id": "CLM700881",
+"dx": "J189",
+"amt": 270.07,
+"payer": "MEDI"
+},
+{
+"id": "CLM700882",
+"dx": "Z0000",
+"amt": 1004,
+"payer": "SELF"
+},
+{
+"id": "CLM700883",
+"dx": "O80",
+"amt": 446.55,
+"payer": "MEDI"
+},
+{
+"id": "CLM700884",
+"dx": "C61",
+"amt": 4184,
+"payer": "MEDI"
+},
+{
+"id": "CLM700886",
+"dx": "C61",
+"amt": 1649,
+"payer": "AETN"
+},
+{
+"id": "CLM700887",
+"dx": "E119",
+"amt": 773.19,
+"payer": "BLUE"
+},
+{
+"id": "CLM700888",
+"dx": "I5022",
+"amt": 1445,
+"payer": "AETN"
+},
+{
+"id": "CLM700889",
+"dx": "N179",
+"amt": 236.98,
+"payer": "AETN"
+},
+{
+"id": "CLM700891",
+"dx": "E119",
+"amt": 692.13,
+"payer": "MEDI"
+},
+{
+"id": "CLM700892",
+"dx": "J189",
+"amt": 2451,
+"payer": "BLUE"
+},
+{
+"id": "CLM700893",
+"dx": "O80",
+"amt": 624.35,
+"payer": "MEDI"
+},
+{
+"id": "CLM700894",
+"dx": "J449",
+"amt": 170.5,
+"payer": "BLUE"
+},
+{
+"id": "CLM700896",
+"dx": "C61",
+"amt": 2959,
+"payer": "BLUE"
+},
+{
+"id": "CLM700897",
+"dx": "A419",
+"amt": 316.51,
+"payer": "BLUE"
+},
+{
+"id": "CLM700898",
+"dx": "O80",
+"amt": 6415,
+"payer": "SELF"
+},
+{
+"id": "CLM700899",
+"dx": "I5022",
+"amt": 448.8,
+"payer": "BLUE"
+},
+{
+"id": "CLM700901",
+"dx": "E119",
+"amt": 3584,
+"payer": "AETN"
+},
+{
+"id": "CLM700902",
+"dx": "O80",
+"amt": 1708,
+"payer": "BLUE"
+},
+{
+"id": "CLM700903",
+"dx": "C61",
+"amt": 274.48,
+"payer": "BLUE"
+},
+{
+"id": "CLM700904",
+"dx": "A419",
+"amt": 51.89,
+"payer": "MEDI"
+},
+{
+"id": "CLM700905",
+"dx": "Z0000",
+"amt": 132.84,
+"payer": "MEDI"
+},
+{
+"id": "CLM700907",
+"dx": "N179",
+"amt": 449.57,
+"payer": "AETN"
+},
+{
+"id": "CLM700908",
+"dx": "A419",
+"amt": 1010,
+"payer": "BLUE"
+},
+{
+"id": "CLM700911",
+"dx": "A419",
+"amt": 637.64,
+"payer": "BLUE"
+},
+{
+"id": "CLM700912",
+"dx": "C61",
+"amt": 213.55,
+"payer": "AETN"
+},
+{
+"id": "CLM700913",
+"dx": "J189",
+"amt": 945.46,
+"payer": "BLUE"
+},
+{
+"id": "CLM700915",
+"dx": "N179",
+"amt": 1735,
+"payer": "MEDI"
+},
+{
+"id": "CLM700916",
+"dx": "Z0000",
+"amt": 473.08,
+"payer": "AETN"
+},
+{
+"id": "CLM700917",
+"dx": "Z0000",
+"amt": 1117,
+"payer": "MEDI"
+},
+{
+"id": "CLM700919",
+"dx": "I10",
+"amt": 330.23,
+"payer": "SELF"
+},
+{
+"id": "CLM700922",
+"dx": "Z0000",
+"amt": 489.19,
+"payer": "BLUE"
+},
+{
+"id": "CLM700923",
+"dx": "N179",
+"amt": 1033,
+"payer": "MEDI"
+},
+{
+"id": "CLM700924",
+"dx": "I10",
+"amt": 3612,
+"payer": "SELF"
+},
+{
+"id": "CLM700925",
+"dx": "E119",
+"amt": 475.45,
+"payer": "MEDI"
+},
+{
+"id": "CLM700926",
+"dx": "A419",
+"amt": 119.77,
+"payer": "MEDI"
+},
+{
+"id": "CLM700927",
+"dx": "I5022",
+"amt": 3987,
+"payer": "MEDI"
+},
+{
+"id": "CLM700928",
+"dx": "E119",
+"amt": 678.82,
+"payer": "SELF"
+},
+{
+"id": "CLM700929",
+"dx": "J189",
+"amt": 2046,
+"payer": "MEDI"
+},
+{
+"id": "CLM700930",
+"dx": "J449",
+"amt": 227.09,
+"payer": "MEDI"
+},
+{
+"id": "CLM700932",
+"dx": "I10",
+"amt": 1325,
+"payer": "AETN"
+},
+{
+"id": "CLM700933",
+"dx": "E119",
+"amt": 249.29,
+"payer": "MEDI"
+},
+{
+"id": "CLM700934",
+"dx": "J189",
+"amt": 2237,
+"payer": "BLUE"
+},
+{
+"id": "CLM700935",
+"dx": "Z0000",
+"amt": 360.18,
+"payer": "AETN"
+},
+{
+"id": "CLM700936",
+"dx": "J189",
+"amt": 205.77,
+"payer": "MEDI"
+},
+{
+"id": "CLM700937",
+"dx": "C61",
+"amt": 155.66,
+"payer": "MEDI"
+},
+{
+"id": "CLM700938",
+"dx": "E119",
+"amt": 454.67,
+"payer": "MEDI"
+},
+{
+"id": "CLM700941",
+"dx": "A419",
+"amt": 503.12,
+"payer": "SELF"
+},
+{
+"id": "CLM700942",
+"dx": "O80",
+"amt": 1081,
+"payer": "AETN"
+},
+{
+"id": "CLM700943",
+"dx": "C61",
+"amt": 2797,
+"payer": "SELF"
+},
+{
+"id": "CLM700944",
+"dx": "Z0000",
+"amt": 391.39,
+"payer": "MEDI"
+},
+{
+"id": "CLM700945",
+"dx": "A419",
+"amt": 180.18,
+"payer": "MEDI"
+},
+{
+"id": "CLM700947",
+"dx": "E119",
+"amt": 1145,
+"payer": "SELF"
+},
+{
+"id": "CLM700948",
+"dx": "O80",
+"amt": 61.7,
+"payer": "MEDI"
+},
+{
+"id": "CLM700949",
+"dx": "I10",
+"amt": 911.96,
+"payer": "MEDI"
+},
+{
+"id": "CLM700950",
+"dx": "I10",
+"amt": 1655,
+"payer": "BLUE"
+},
+{
+"id": "CLM700951",
+"dx": "J449",
+"amt": 429.3,
+"payer": "MEDI"
+},
+{
+"id": "CLM700952",
+"dx": "A419",
+"amt": 900.88,
+"payer": "AETN"
+},
+{
+"id": "CLM700953",
+"dx": "N179",
+"amt": 1367,
+"payer": "MEDI"
+},
+{
+"id": "CLM700954",
+"dx": "E119",
+"amt": 230.21,
+"payer": "BLUE"
+},
+{
+"id": "CLM700955",
+"dx": "J189",
+"amt": 1596,
+"payer": "MEDI"
+},
+{
+"id": "CLM700957",
+"dx": "Z0000",
+"amt": 1380,
+"payer": "MEDI"
+},
+{
+"id": "CLM700958",
+"dx": "E119",
+"amt": 6510,
+"payer": "SELF"
+},
+{
+"id": "CLM700960",
+"dx": "C61",
+"amt": 293.7,
+"payer": "MEDI"
+},
+{
+"id": "CLM700962",
+"dx": "Z0000",
+"amt": 466.67,
+"payer": "BLUE"
+},
+{
+"id": "CLM700963",
+"dx": "Z0000",
+"amt": 1567,
+"payer": "SELF"
+},
+{
+"id": "CLM700964",
+"dx": "O80",
+"amt": 1551,
+"payer": "MEDI"
+},
+{
+"id": "CLM700965",
+"dx": "N179",
+"amt": 2873,
+"payer": "MEDI"
+},
+{
+"id": "CLM700966",
+"dx": "E119",
+"amt": 4823,
+"payer": "MEDI"
+},
+{
+"id": "CLM700967",
+"dx": "Z0000",
+"amt": 2756,
+"payer": "MEDI"
+},
+{
+"id": "CLM700968",
+"dx": "J449",
+"amt": 1124,
+"payer": "MEDI"
+},
+{
+"id": "CLM700970",
+"dx": "A419",
+"amt": 2216,
+"payer": "SELF"
+},
+{
+"id": "CLM700971",
+"dx": "C61",
+"amt": 886.72,
+"payer": "BLUE"
+},
+{
+"id": "CLM700972",
+"dx": "N179",
+"amt": 1087,
+"payer": "MEDI"
+},
+{
+"id": "CLM700973",
+"dx": "Z0000",
+"amt": 181.74,
+"payer": "MEDI"
+},
+{
+"id": "CLM700975",
+"dx": "I5022",
+"amt": 632.45,
+"payer": "MEDI"
+},
+{
+"id": "CLM700976",
+"dx": "Z0000",
+"amt": 110.57,
+"payer": "MEDI"
+},
+{
+"id": "CLM700979",
+"dx": "I10",
+"amt": 233.77,
+"payer": "AETN"
+},
+{
+"id": "CLM700980",
+"dx": "J189",
+"amt": 416.74,
+"payer": "MEDI"
+},
+{
+"id": "CLM700981",
+"dx": "E119",
+"amt": 690.11,
+"payer": "MEDI"
+},
+{
+"id": "CLM700982",
+"dx": "Z0000",
+"amt": 663.09,
+"payer": "BLUE"
+},
+{
+"id": "CLM700983",
+"dx": "E119",
+"amt": 1448,
+"payer": "AETN"
+},
+{
+"id": "CLM700984",
+"dx": "A419",
+"amt": 2147,
+"payer": "BLUE"
+},
+{
+"id": "CLM700987",
+"dx": "C61",
+"amt": 4759,
+"payer": "MEDI"
+},
+{
+"id": "CLM700989",
+"dx": "J189",
+"amt": 913.15,
+"payer": "MEDI"
+},
+{
+"id": "CLM700990",
+"dx": "I5022",
+"amt": 494.59,
+"payer": "AETN"
+},
+{
+"id": "CLM700991",
+"dx": "N179",
+"amt": 1760,
+"payer": "MEDI"
+},
+{
+"id": "CLM700992",
+"dx": "E119",
+"amt": 970.04,
+"payer": "SELF"
+},
+{
+"id": "CLM700993",
+"dx": "A419",
+"amt": 427.17,
+"payer": "AETN"
+},
+{
+"id": "CLM700994",
+"dx": "I5022",
+"amt": 1169,
+"payer": "BLUE"
+},
+{
+"id": "CLM700996",
+"dx": "C61",
+"amt": 187.0,
+"payer": "MEDI"
+},
+{
+"id": "CLM700997",
+"dx": "O80",
+"amt": 23.75,
+"payer": "SELF"
+},
+{
+"id": "CLM700998",
+"dx": "Z0000",
+"amt": 1660,
+"payer": "AETN"
+},
+{
+"id": "CLM700999",
+"dx": "J189",
+"amt": 299.38,
+"payer": "SELF"
+},
+{
+"id": "CLM701000",
+"dx": "J189",
+"amt": 1981,
+"payer": "AETN"
+},
+{
+"id": "CLM701001",
+"dx": "J189",
+"amt": 177.57,
+"payer": "AETN"
+},
+{
+"id": "CLM701002",
+"dx": "J189",
+"amt": 2510,
+"payer": "MEDI"
+},
+{
+"id": "CLM701003",
+"dx": "N179",
+"amt": 2010,
+"payer": "MEDI"
+},
+{
+"id": "CLM701004",
+"dx": "I10",
+"amt": 257.81,
+"payer": "MEDI"
+},
+{
+"id": "CLM701005",
+"dx": "E119",
+"amt": 1471,
+"payer": "MEDI"
+},
+{
+"id": "CLM701007",
+"dx": "I5022",
+"amt": 1885,
+"payer": "MEDI"
+},
+{
+"id": "CLM701008",
+"dx": "Z0000",
+"amt": 699.56,
+"payer": "SELF"
+},
+{
+"id": "CLM701009",
+"dx": "I5022",
+"amt": 432.13,
+"payer": "MEDI"
+},
+{
+"id": "CLM701010",
+"dx": "J449",
+"amt": 1529,
+"payer": "MEDI"
+},
+{
+"id": "CLM701011",
+"dx": "Z0000",
+"amt": 549.75,
+"payer": "BLUE"
+},
+{
+"id": "CLM701012",
+"dx": "A419",
+"amt": 1655,
+"payer": "MEDI"
+},
+{
+"id": "CLM701013",
+"dx": "N179",
+"amt": 544.06,
+"payer": "MEDI"
+},
+{
+"id": "CLM701014",
+"dx": "O80",
+"amt": 515.97,
+"payer": "AETN"
+},
+{
+"id": "CLM701016",
+"dx": "I10",
+"amt": 519.84,
+"payer": "AETN"
+},
+{
+"id": "CLM701017",
+"dx": "E119",
+"amt": 1224,
+"payer": "AETN"
+},
+{
+"id": "CLM701018",
+"dx": "J449",
+"amt": 1439,
+"payer": "MEDI"
+},
+{
+"id": "CLM701020",
+"dx": "C61",
+"amt": 483.14,
+"payer": "SELF"
+},
+{
+"id": "CLM701021",
+"dx": "C61",
+"amt": 331.36,
+"payer": "MEDI"
+},
+{
+"id": "CLM701022",
+"dx": "O80",
+"amt": 819.42,
+"payer": "SELF"
+},
+{
+"id": "CLM701023",
+"dx": "I10",
+"amt": 334.59,
+"payer": "AETN"
+},
+{
+"id": "CLM701024",
+"dx": "J189",
+"amt": 1452,
+"payer": "MEDI"
+},
+{
+"id": "CLM701025",
+"dx": "I5022",
+"amt": 395.68,
+"payer": "BLUE"
+},
+{
+"id": "CLM701027",
+"dx": "I5022",
+"amt": 617.96,
+"payer": "AETN"
+},
+{
+"id": "CLM701028",
+"dx": "J449",
+"amt": 910.42,
+"payer": "MEDI"
+},
+{
+"id": "CLM701029",
+"dx": "J189",
+"amt": 815.7,
+"payer": "BLUE"
+},
+{
+"id": "CLM701030",
+"dx": "J189",
+"amt": 158.7,
+"payer": "AETN"
+},
+{
+"id": "CLM701031",
+"dx": "E119",
+"amt": 309.07,
+"payer": "MEDI"
+},
+{
+"id": "CLM701032",
+"dx": "N179",
+"amt": 769.37,
+"payer": "MEDI"
+},
+{
+"id": "CLM701033",
+"dx": "I10",
+"amt": 154.69,
+"payer": "MEDI"
+},
+{
+"id": "CLM701034",
+"dx": "C61",
+"amt": 588.16,
+"payer": "SELF"
+},
+{
+"id": "CLM701035",
+"dx": "I5022",
+"amt": 287.99,
+"payer": "MEDI"
+},
+{
+"id": "CLM701036",
+"dx": "J449",
+"amt": 3796,
+"payer": "MEDI"
+},
+{
+"id": "CLM701037",
+"dx": "I5022",
+"amt": 302.73,
+"payer": "MEDI"
+},
+{
+"id": "CLM701038",
+"dx": "N179",
+"amt": 949.33,
+"payer": "SELF"
+},
+{
+"id": "CLM701040",
+"dx": "J189",
+"amt": 543.1,
+"payer": "MEDI"
+},
+{
+"id": "CLM701041",
+"dx": "E119",
+"amt": 1308,
+"payer": "AETN"
+},
+{
+"id": "CLM701042",
+"dx": "Z0000",
+"amt": 907.89,
+"payer": "BLUE"
+},
+{
+"id": "CLM701043",
+"dx": "E119",
+"amt": 715.92,
+"payer": "MEDI"
+},
+{
+"id": "CLM701044",
+"dx": "A419",
+"amt": 354.22,
+"payer": "BLUE"
+},
+{
+"id": "CLM701045",
+"dx": "N179",
+"amt": 77.95,
+"payer": "SELF"
+},
+{
+"id": "CLM701046",
+"dx": "Z0000",
+"amt": 256.68,
+"payer": "MEDI"
+},
+{
+"id": "CLM701047",
+"dx": "C61",
+"amt": 2537,
+"payer": "SELF"
+},
+{
+"id": "CLM701049",
+"dx": "J449",
+"amt": 299.79,
+"payer": "BLUE"
+},
+{
+"id": "CLM701050",
+"dx": "O80",
+"amt": 569.5,
+"payer": "MEDI"
+},
+{
+"id": "CLM701051",
+"dx": "A419",
+"amt": 480.29,
+"payer": "SELF"
+},
+{
+"id": "CLM701052",
+"dx": "Z0000",
+"amt": 730.79,
+"payer": "AETN"
+},
+{
+"id": "CLM701053",
+"dx": "J189",
+"amt": 1454,
+"payer": "BLUE"
+},
+{
+"id": "CLM701054",
+"dx": "I10",
+"amt": 723.49,
+"payer": "BLUE"
+},
+{
+"id": "CLM701055",
+"dx": "E119",
+"amt": 832.62,
+"payer": "AETN"
+},
+{
+"id": "CLM701057",
+"dx": "I5022",
+"amt": 785.97,
+"payer": "MEDI"
+},
+{
+"id": "CLM701059",
+"dx": "E119",
+"amt": 1637,
+"payer": "AETN"
+},
+{
+"id": "CLM701060",
+"dx": "J189",
+"amt": 113.91,
+"payer": "SELF"
+},
+{
+"id": "CLM701061",
+"dx": "Z0000",
+"amt": 1661,
+"payer": "MEDI"
+},
+{
+"id": "CLM701062",
+"dx": "E119",
+"amt": 779.16,
+"payer": "BLUE"
+},
+{
+"id": "CLM701064",
+"dx": "J449",
+"amt": 92.13,
+"payer": "AETN"
+},
+{
+"id": "CLM701065",
+"dx": "N179",
+"amt": 2131,
+"payer": "BLUE"
+},
+{
+"id": "CLM701066",
+"dx": "I5022",
+"amt": 386.04,
+"payer": "BLUE"
+},
+{
+"id": "CLM701067",
+"dx": "J189",
+"amt": 2745,
+"payer": "MEDI"
+},
+{
+"id": "CLM701068",
+"dx": "O80",
+"amt": 110.1,
+"payer": "MEDI"
+},
+{
+"id": "CLM701069",
+"dx": "J189",
+"amt": 605.59,
+"payer": "AETN"
+},
+{
+"id": "CLM701070",
+"dx": "J189",
+"amt": 796.63,
+"payer": "MEDI"
+},
+{
+"id": "CLM701071",
+"dx": "I5022",
+"amt": 3831,
+"payer": "MEDI"
+},
+{
+"id": "CLM701073",
+"dx": "Z0000",
+"amt": 637.57,
+"payer": "BLUE"
+},
+{
+"id": "CLM701074",
+"dx": "E119",
+"amt": 618.7,
+"payer": "MEDI"
+},
+{
+"id": "CLM701075",
+"dx": "J189",
+"amt": 570.05,
+"payer": "AETN"
+},
+{
+"id": "CLM701076",
+"dx": "E119",
+"amt": 2580,
+"payer": "SELF"
+},
+{
+"id": "CLM701079",
+"dx": "C61",
+"amt": 1244,
+"payer": "SELF"
+},
+{
+"id": "CLM701081",
+"dx": "J449",
+"amt": 672.13,
+"payer": "AETN"
+},
+{
+"id": "CLM701082",
+"dx": "Z0000",
+"amt": 35.22,
+"payer": "MEDI"
+},
+{
+"id": "CLM701084",
+"dx": "I5022",
+"amt": 529.71,
+"payer": "MEDI"
+},
+{
+"id": "CLM701085",
+"dx": "I10",
+"amt": 167.19,
+"payer": "SELF"
+},
+{
+"id": "CLM701086",
+"dx": "A419",
+"amt": 859.61,
+"payer": "SELF"
+},
+{
+"id": "CLM701087",
+"dx": "A419",
+"amt": 455.48,
+"payer": "BLUE"
+},
+{
+"id": "CLM701088",
+"dx": "C61",
+"amt": 150.33,
+"payer": "SELF"
+},
+{
+"id": "CLM701089",
+"dx": "I10",
+"amt": 874.25,
+"payer": "MEDI"
+},
+{
+"id": "CLM701090",
+"dx": "J189",
+"amt": 1566,
+"payer": "MEDI"
+},
+{
+"id": "CLM701091",
+"dx": "N179",
+"amt": 368.77,
+"payer": "MEDI"
+},
+{
+"id": "CLM701092",
+"dx": "J189",
+"amt": 998.01,
+"payer": "SELF"
+},
+{
+"id": "CLM701095",
+"dx": "J189",
+"amt": 240.53,
+"payer": "MEDI"
+},
+{
+"id": "CLM701097",
+"dx": "Z0000",
+"amt": 389.42,
+"payer": "MEDI"
+},
+{
+"id": "CLM701098",
+"dx": "Z0000",
+"amt": 167.36,
+"payer": "SELF"
+},
+{
+"id": "CLM701099",
+"dx": "C61",
+"amt": 3413,
+"payer": "BLUE"
+},
+{
+"id": "CLM701100",
+"dx": "N179",
+"amt": 1833,
+"payer": "SELF"
+},
+{
+"id": "CLM701102",
+"dx": "J189",
+"amt": 407.82,
+"payer": "SELF"
+},
+{
+"id": "CLM701103",
+"dx": "J449",
+"amt": 994.48,
+"payer": "MEDI"
+},
+{
+"id": "CLM701104",
+"dx": "I10",
+"amt": 88.62,
+"payer": "SELF"
+},
+{
+"id": "CLM701105",
+"dx": "J449",
+"amt": 3574,
+"payer": "AETN"
+},
+{
+"id": "CLM701107",
+"dx": "I5022",
+"amt": 338.96,
+"payer": "BLUE"
+},
+{
+"id": "CLM701109",
+"dx": "J189",
+"amt": 530.44,
+"payer": "BLUE"
+},
+{
+"id": "CLM701110",
+"dx": "J189",
+"amt": 645.61,
+"payer": "AETN"
+},
+{
+"id": "CLM701113",
+"dx": "A419",
+"amt": 451.71,
+"payer": "BLUE"
+},
+{
+"id": "CLM701114",
+"dx": "O80",
+"amt": 1296,
+"payer": "AETN"
+},
+{
+"id": "CLM701115",
+"dx": "C61",
+"amt": 2524,
+"payer": "BLUE"
+},
+{
+"id": "CLM701116",
+"dx": "Z0000",
+"amt": 671.87,
+"payer": "MEDI"
+},
+{
+"id": "CLM701117",
+"dx": "Z0000",
+"amt": 690.41,
+"payer": "SELF"
+},
+{
+"id": "CLM701118",
+"dx": "I5022",
+"amt": 158.5,
+"payer": "AETN"
+},
+{
+"id": "CLM701119",
+"dx": "N179",
+"amt": 473.09,
+"payer": "SELF"
+},
+{
+"id": "CLM701120",
+"dx": "J189",
+"amt": 2008,
+"payer": "BLUE"
+},
+{
+"id": "CLM701121",
+"dx": "O80",
+"amt": 374.87,
+"payer": "SELF"
+},
+{
+"id": "CLM701123",
+"dx": "Z0000",
+"amt": 2467,
+"payer": "SELF"
+},
+{
+"id": "CLM701124",
+"dx": "I5022",
+"amt": 406.91,
+"payer": "MEDI"
+},
+{
+"id": "CLM701125",
+"dx": "I10",
+"amt": 1285,
+"payer": "SELF"
+},
+{
+"id": "CLM701126",
+"dx": "O80",
+"amt": 524.47,
+"payer": "MEDI"
+},
+{
+"id": "CLM701129",
+"dx": "I5022",
+"amt": 517.87,
+"payer": "AETN"
+},
+{
+"id": "CLM701131",
+"dx": "N179",
+"amt": 3659,
+"payer": "MEDI"
+},
+{
+"id": "CLM701132",
+"dx": "J189",
+"amt": 1446,
+"payer": "MEDI"
+},
+{
+"id": "CLM701135",
+"dx": "I10",
+"amt": 516.37,
+"payer": "MEDI"
+},
+{
+"id": "CLM701136",
+"dx": "I5022",
+"amt": 692.43,
+"payer": "AETN"
+},
+{
+"id": "CLM701138",
+"dx": "C61",
+"amt": 1103,
+"payer": "MEDI"
+},
+{
+"id": "CLM701139",
+"dx": "E119",
+"amt": 995.6,
+"payer": "MEDI"
+},
+{
+"id": "CLM701140",
+"dx": "E119",
+"amt": 730.95,
+"payer": "SELF"
+},
+{
+"id": "CLM701141",
+"dx": "I5022",
+"amt": 378.16,
+"payer": "MEDI"
+},
+{
+"id": "CLM701142",
+"dx": "O80",
+"amt": 193.79,
+"payer": "MEDI"
+},
+{
+"id": "CLM701143",
+"dx": "E119",
+"amt": 398.15,
+"payer": "MEDI"
+},
+{
+"id": "CLM701145",
+"dx": "A419",
+"amt": 699.11,
+"payer": "MEDI"
+},
+{
+"id": "CLM701146",
+"dx": "C61",
+"amt": 685.7,
+"payer": "AETN"
+},
+{
+"id": "CLM701147",
+"dx": "N179",
+"amt": 183.88,
+"payer": "MEDI"
+},
+{
+"id": "CLM701148",
+"dx": "I5022",
+"amt": 1035,
+"payer": "SELF"
+},
+{
+"id": "CLM701149",
+"dx": "E119",
+"amt": 103.26,
+"payer": "MEDI"
+},
+{
+"id": "CLM701150",
+"dx": "C61",
+"amt": 424.75,
+"payer": "SELF"
+},
+{
+"id": "CLM701152",
+"dx": "N179",
+"amt": 2823,
+"payer": "BLUE"
+},
+{
+"id": "CLM701153",
+"dx": "I10",
+"amt": 1068,
+"payer": "MEDI"
+},
+{
+"id": "CLM701155",
+"dx": "J189",
+"amt": 1419,
+"payer": "MEDI"
+},
+{
+"id": "CLM701156",
+"dx": "J189",
+"amt": 484.81,
+"payer": "SELF"
+},
+{
+"id": "CLM701157",
+"dx": "I10",
+"amt": 179.43,
+"payer": "MEDI"
+},
+{
+"id": "CLM701158",
+"dx": "N179",
+"amt": 240.98,
+"payer": "AETN"
+},
+{
+"id": "CLM701159",
+"dx": "I10",
+"amt": 1524,
+"payer": "MEDI"
+},
+{
+"id": "CLM701160",
+"dx": "I5022",
+"amt": 559.23,
+"payer": "BLUE"
+},
+{
+"id": "CLM701161",
+"dx": "I10",
+"amt": 265.31,
+"payer": "AETN"
+},
+{
+"id": "CLM701163",
+"dx": "I10",
+"amt": 3192,
+"payer": "AETN"
+},
+{
+"id": "CLM701164",
+"dx": "I5022",
+"amt": 885.21,
+"payer": "SELF"
+},
+{
+"id": "CLM701165",
+"dx": "J449",
+"amt": 252.05,
+"payer": "SELF"
+},
+{
+"id": "CLM701166",
+"dx": "E119",
+"amt": 1063,
+"payer": "SELF"
+},
+{
+"id": "CLM701167",
+"dx": "A419",
+"amt": 602.65,
+"payer": "MEDI"
+},
+{
+"id": "CLM701169",
+"dx": "J189",
+"amt": 1161,
+"payer": "MEDI"
+},
+{
+"id": "CLM701171",
+"dx": "N179",
+"amt": 1109,
+"payer": "BLUE"
+},
+{
+"id": "CLM701172",
+"dx": "J189",
+"amt": 341.06,
+"payer": "AETN"
+},
+{
+"id": "CLM701174",
+"dx": "I10",
+"amt": 2068,
+"payer": "AETN"
+},
+{
+"id": "CLM701175",
+"dx": "J449",
+"amt": 1545,
+"payer": "SELF"
+},
+{
+"id": "CLM701176",
+"dx": "N179",
+"amt": 485.28,
+"payer": "SELF"
+},
+{
+"id": "CLM701177",
+"dx": "A419",
+"amt": 6688,
+"payer": "AETN"
+},
+{
+"id": "CLM701179",
+"dx": "C61",
+"amt": 869.87,
+"payer": "MEDI"
+},
+{
+"id": "CLM701180",
+"dx": "I5022",
+"amt": 2035,
+"payer": "SELF"
+},
+{
+"id": "CLM701182",
+"dx": "I10",
+"amt": 1522,
+"payer": "MEDI"
+},
+{
+"id": "CLM701183",
+"dx": "J449",
+"amt": 955.65,
+"payer": "BLUE"
+},
+{
+"id": "CLM701185",
+"dx": "A419",
+"amt": 290.84,
+"payer": "AETN"
+},
+{
+"id": "CLM701186",
+"dx": "I10",
+"amt": 451.73,
+"payer": "MEDI"
+},
+{
+"id": "CLM701187",
+"dx": "C61",
+"amt": 595.49,
+"payer": "MEDI"
+},
+{
+"id": "CLM701189",
+"dx": "O80",
+"amt": 244.11,
+"payer": "MEDI"
+},
+{
+"id": "CLM701190",
+"dx": "I10",
+"amt": 2908,
+"payer": "AETN"
+},
+{
+"id": "CLM701191",
+"dx": "N179",
+"amt": 1667,
+"payer": "SELF"
+},
+{
+"id": "CLM701192",
+"dx": "O80",
+"amt": 408.24,
+"payer": "SELF"
+},
+{
+"id": "CLM701195",
+"dx": "Z0000",
+"amt": 530.56,
+"payer": "MEDI"
+},
+{
+"id": "CLM701197",
+"dx": "A419",
+"amt": 1837,
+"payer": "MEDI"
+},
+{
+"id": "CLM701198",
+"dx": "J449",
+"amt": 516.54,
+"payer": "SELF"
+},
+{
+"id": "CLM701199",
+"dx": "J189",
+"amt": 321.64,
+"payer": "BLUE"
+}
+]

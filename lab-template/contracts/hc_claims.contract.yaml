@@ -1,0 +1,22 @@
+dataset: hc_claims
+owner: claims-data-team@hospital.example
+source: synthetic claims (EHR_A ICD-10, EHR_B local codes)
+freshness_sla: "nightly by 06:00"
+policies: [CCG-03 coding guidance, PHI-01 minimum necessary]
+columns:
+  - { name: CLAIM_ID, type: string, nullable: false, unique: true, classification: internal }
+  - { name: PATIENT_ID, type: string, nullable: false, classification: phi, masking: tokenize }
+  - { name: PATIENT_GENDER, type: string, allowed: [F, M], classification: phi, masking: drop_in_curated }
+  - { name: SERVICE_DATE, type: date, nullable: false, classification: phi, masking: generalize_to_month }
+  - { name: SOURCE_SYSTEM, type: string, allowed: [EHR_A, EHR_B], classification: internal }
+  - { name: LOCAL_CODE, type: string, classification: phi, masking: drop_in_curated }
+  - { name: DIAGNOSIS_CODE, type: string, classification: phi, masking: aggregate_only }
+  - { name: PROCEDURE_CODE, type: string, classification: phi, masking: aggregate_only }
+  - { name: AMOUNT, type: decimal, nullable: false, min: 0, classification: confidential }
+  - { name: PAYER, type: string, classification: internal }
+  - { name: STATUS, type: string, allowed: [PAID, PENDING, DENIED], classification: internal }
+quality:
+  - "duplicate CLAIM_ID = 0"
+  - "null DIAGNOSIS_CODE < 40%"
+  - "every EHR_B LOCAL_CODE maps to an approved ICD-10 code, else certified-coder review (CCG-03)"
+  - "gender-specific codes match PATIENT_GENDER, else coder review"

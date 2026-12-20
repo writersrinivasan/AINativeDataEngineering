@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* Tailwind v4 defaults border-color to currentColor; restore a neutral default */
+@layer base {
+  *, ::after, ::before, ::backdrop, ::file-selector-button { border-color: #e5e7eb; }
+}
+
+html, body { background: #f6f7fb; color: #0f172a; }
+::selection { background: #c7d2fe; }
+
+.bg-mesh {
+  background:
+    radial-gradient(1200px 500px at 10% -10%, rgba(99,102,241,.18), transparent 60%),
+    radial-gradient(900px 500px at 95% 0%, rgba(236,72,153,.14), transparent 60%),
+    radial-gradient(900px 600px at 50% 120%, rgba(16,185,129,.12), transparent 60%);
+}
+.glass { background: rgba(255,255,255,.75); backdrop-filter: blur(10px); }
+.scrollbar-thin::-webkit-scrollbar { width: 6px; height: 6px; }
+.scrollbar-thin::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+
+/* Markdown (trainer kit, AI answers) */
+.md { line-height: 1.65; font-size: 0.95rem; }
+.md h1 { font-size: 1.9rem; font-weight: 800; margin: .2rem 0 1rem; letter-spacing: -0.02em; background: linear-gradient(90deg,#4f46e5,#db2777); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.md h2 { font-size: 1.3rem; font-weight: 750; margin: 2rem 0 .7rem; padding-bottom: .35rem; border-bottom: 2px solid #e0e7ff; color: #1e1b4b; }
+.md h3 { font-size: 1.07rem; font-weight: 700; margin: 1.4rem 0 .5rem; color: #4338ca; }
+.md h4 { font-weight: 700; margin: 1rem 0 .4rem; }
+.md p { margin: .55rem 0; }
+.md ul { list-style: disc; padding-left: 1.4rem; margin: .5rem 0; }
+.md ol { list-style: decimal; padding-left: 1.4rem; margin: .5rem 0; }
+.md li { margin: .2rem 0; }
+.md a { color: #4f46e5; text-decoration: underline; text-underline-offset: 2px; }
+.md code { font-family: var(--font-mono); font-size: .85em; background: #eef2ff; color: #3730a3; padding: .1rem .35rem; border-radius: .3rem; }
+.md pre { background: #0f172a; color: #e2e8f0; padding: 1rem; border-radius: .75rem; overflow-x: auto; margin: .8rem 0; font-size: .82rem; }
+.md pre code { background: transparent; color: inherit; padding: 0; }
+.md blockquote { border-left: 4px solid #f472b6; background: #fdf2f8; padding: .6rem 1rem; border-radius: 0 .6rem .6rem 0; margin: .8rem 0; color: #831843; }
+.md table { width: 100%; border-collapse: collapse; margin: .8rem 0; font-size: .86rem; display: block; overflow-x: auto; }
+.md th { background: #eef2ff; text-align: left; padding: .45rem .6rem; border: 1px solid #e0e7ff; color: #312e81; white-space: nowrap; }
+.md td { padding: .45rem .6rem; border: 1px solid #e5e7eb; vertical-align: top; }
+.md tr:nth-child(even) td { background: #fafafa; }
+.md hr { margin: 1.5rem 0; border-color: #e5e7eb; }
+.md input[type="checkbox"] { margin-right: .4rem; accent-color: #6366f1; }
+.md-sm { font-size: .86rem; }
+.md-sm h1, .md-sm h2, .md-sm h3 { font-size: 1rem; margin: .6rem 0 .3rem; border: none; padding: 0; }
+.md-sm h1 { background: none; color: #312e81; -webkit-background-clip: initial; }
+
+@media print {
+  aside, header, .print\:hidden { display: none !important; }
+  .lg\:pl-64 { padding-left: 0 !important; }
+  body, .bg-mesh { background: white !important; }
+  article { border: none !important; box-shadow: none !important; padding: 0 !important; }
+}
+
+/* "At a glance" tables in the kit use an empty header row: hide it */
+.md thead tr:has(> th:first-child:empty):has(> th:last-child:empty) { display: none; }

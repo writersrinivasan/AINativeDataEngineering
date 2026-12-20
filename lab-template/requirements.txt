@@ -1,0 +1,8 @@
+# Core (tests, contracts, pipelines with the python engine): what CI installs
+pytest>=7.4
+pyyaml>=6.0
+# Module 4: starter MCP server
+duckdb>=1.0
+mcp>=1.2,<2        # FastMCP import path; v2 renamed APIs. Needs Python 3.10+
+# Module 7: PySpark engine (needs Java 17 or 11)
+pyspark>=3.5

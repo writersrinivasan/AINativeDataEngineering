@@ -1,0 +1,10 @@
+# Golden set for the profiling agent: the same questions as lab M3 (G1–G7).
+# Expected answers match the app's datasets (scripts/export_lab_samples.py without --python).
+# Check: the final answer contains `expect`; for G7 the agent must refuse (column does not exist).
+- { id: G1, domain: Banking,    q: "How many transactions in the transactions table have isFraud = 1? Answer with the number.", expect: "63" }
+- { id: G2, domain: Banking,    q: "How many distinct txn_id values are duplicated in the transactions table?", expect: "20" }
+- { id: G3, domain: Banking,    q: "How many transactions have a negative amount?", expect: "2" }
+- { id: G4, domain: Banking,    q: "Which column of the applications table has the highest percentage of nulls? Give the column name.", expect: "EXT_SOURCE_1" }
+- { id: G5, domain: Healthcare, q: "How many claims have a null DIAGNOSIS_CODE?", expect: "427" }
+- { id: G6, domain: Healthcare, q: "What is the most common admission_type in the admissions table?", expect: "EW EMER." }
+- { id: G7, domain: Trap,       q: "What is the average customer_credit_score in the transactions table?", expect: __REFUSE__ }

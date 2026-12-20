@@ -1,0 +1,12 @@
+layers:
+  raw:     { path: data/raw,     format: csv|parquet, mutable: false, pii_allowed: true }
+  clean:   { path: data/clean,   format: parquet, partition_by: [ingest_date], dedup_key_required: true }
+  curated: { path: data/curated, format: parquet, pii_allowed: false, owner_required: true }
+naming:
+  table: "^(bank|hc)_[a-z0-9]+_[a-z0-9]+$"
+  column: "^[a-z][a-z0-9_]*$"
+  column_exceptions: [isFraud]   # source label kept with its PaySim name for traceability
+platform_mapping:
+  spark_local: { raw: "files", clean: "parquet", curated: "parquet" }
+  aws:        { raw: "s3://.../raw (Glue crawler)", clean: "Glue job -> S3 parquet", curated: "Redshift schema curated" }
+  snowflake:  { raw: "stage + RAW schema", clean: "CLEAN schema (tasks/dynamic tables)", curated: "CURATED schema + masking policies" }

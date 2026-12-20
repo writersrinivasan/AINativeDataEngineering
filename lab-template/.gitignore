@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.check/
+data/curated/
+data/clean/
+data/quarantine/
+data/logs/
+data/checkpoints/
+data/*.duckdb
+# full datasets from Kaggle/PhysioNet: never commit, check their licence terms
+data/raw/PS_*.csv
+data/raw/application_*.csv
+data/raw/bureau*.csv.zip
+.env
+secrets/
