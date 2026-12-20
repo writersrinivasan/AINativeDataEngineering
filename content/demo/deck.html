@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>From Claim to Clean Code: Agentic AI for Healthcare Data</title>
+<style>
+  @page { size: 1280px 720px; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font-family: -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif; color: #0f172a; background: #e2e8f0; }
+  .slide { width: 1280px; height: 720px; position: relative; overflow: hidden; background: #fff; page-break-after: always; break-after: page; padding: 56px 72px; display: flex; flex-direction: column; }
+  .slide:last-child { page-break-after: auto; break-after: auto; }
+  @media screen { .slide { margin: 24px auto; box-shadow: 0 10px 30px rgba(15,23,42,.15); border-radius: 12px; } }
+  .mesh { position: absolute; inset: 0; z-index: 0; background:
+      radial-gradient(600px 400px at 100% 0%, rgba(236,72,153,.10), transparent 60%),
+      radial-gradient(500px 400px at 0% 100%, rgba(99,102,241,.10), transparent 60%); }
+  .slide > *:not(.mesh) { position: relative; z-index: 1; }
+  .kicker { font-size: 14px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+  h1 { font-size: 54px; line-height: 1.05; font-weight: 850; letter-spacing: -.02em; }
+  h2 { font-size: 38px; line-height: 1.1; font-weight: 800; letter-spacing: -.015em; margin-top: 6px; }
+  .lead { font-size: 20px; color: #475569; margin-top: 10px; max-width: 1000px; line-height: 1.45; }
+  .grad { background: linear-gradient(90deg, #f43f5e, #c026d3 45%, #4f46e5); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .row { display: flex; gap: 20px; }
+  .col { display: flex; flex-direction: column; gap: 14px; }
+  .card { border-radius: 18px; padding: 20px 22px; background: #fff; border: 1.5px solid #e2e8f0; box-shadow: 0 4px 14px rgba(15,23,42,.06); }
+  .card h3 { font-size: 19px; font-weight: 800; margin-bottom: 6px; }
+  .card p, .card li { font-size: 15.5px; color: #334155; line-height: 1.45; }
+  .card ul { padding-left: 18px; }
+  .card li + li { margin-top: 4px; }
+  .pill { display: inline-block; border-radius: 999px; padding: 6px 14px; font-size: 14px; font-weight: 700; }
+  .num { font-size: 60px; font-weight: 900; letter-spacing: -.03em; line-height: 1; }
+  .small { font-size: 13px; color: #64748b; }
+  .foot { position: absolute !important; bottom: 22px; left: 72px; right: 72px; display: flex; justify-content: space-between; font-size: 12px; color: #94a3b8; }
+  .bar { position: absolute !important; top: 0; left: 0; right: 0; height: 8px; }
+  .step { display: flex; gap: 12px; align-items: flex-start; }
+  .dot { flex: none; width: 30px; height: 30px; border-radius: 50%; color: #fff; font-weight: 800; font-size: 14px; display: grid; place-items: center; }
+  .code { font-family: "SF Mono", Menlo, Consolas, monospace; font-size: 13px; background: #0f172a; color: #e2e8f0; border-radius: 12px; padding: 14px 16px; line-height: 1.5; white-space: pre; }
+  .node { border-radius: 14px; padding: 12px 10px; text-align: center; font-size: 14px; font-weight: 750; border: 2px solid; background: #fff; }
+  .node span { display: block; font-size: 11.5px; font-weight: 500; color: #64748b; margin-top: 2px; }
+  .arrow { color: #94a3b8; font-size: 26px; align-self: center; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; }
+  th { text-align: left; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #64748b; padding: 8px 12px; border-bottom: 2px solid #e2e8f0; }
+  td { padding: 10px 12px; border-bottom: 1px solid #eef2f7; vertical-align: top; color: #334155; }
+  /* palette */
+  .mcp { color: #059669; } .rag { color: #0284c7; } .orch { color: #7c3aed; } .hitl { color: #e11d48; }
+  .bg-mcp { background: linear-gradient(135deg, #10b981, #14b8a6); } .bg-rag { background: linear-gradient(135deg, #0ea5e9, #06b6d4); }
+  .bg-orch { background: linear-gradient(135deg, #6366f1, #8b5cf6); } .bg-hitl { background: linear-gradient(135deg, #f43f5e, #ec4899); }
+  .bg-warm { background: linear-gradient(135deg, #f59e0b, #f97316); } .bg-dark { background: linear-gradient(135deg, #0f172a, #312e81); }
+</style>
+</head>
+<body>
+
+<!-- 1 · Title -->
+<section class="slide" style="background: linear-gradient(135deg, #f43f5e 0%, #c026d3 45%, #4338ca 100%); color: #fff; justify-content: center;">
+  <div class="kicker" style="opacity:.9">Live demonstration · Healthcare · 30 minutes</div>
+  <h1 style="font-size:66px; margin-top:14px; max-width:1050px;">From Claim to Clean Code</h1>
+  <div style="font-size:30px; font-weight:700; margin-top:10px; opacity:.95;">Agentic AI for healthcare data, with a human in charge</div>
+  <div class="row" style="margin-top:36px; gap:12px;">
+    <span class="pill" style="background:rgba(255,255,255,.2)">🔌 MCP · governed access</span>
+    <span class="pill" style="background:rgba(255,255,255,.2)">📚 RAG · grounded answers</span>
+    <span class="pill" style="background:rgba(255,255,255,.2)">🤖 Multi-agent orchestration</span>
+    <span class="pill" style="background:rgba(255,255,255,.2)">🧑‍⚕️ Human-in-the-loop</span>
+  </div>
+  <div style="position:absolute; bottom:40px; left:72px; font-size:14px; opacity:.85;">All data shown is synthetic. Policies are illustrative.</div>
+</section>
+
+<!-- 2 · Agenda -->
+<section class="slide">
+  <div class="mesh"></div>
+  <div class="kicker grad">Our 30 minutes</div>
+  <h2>One problem, three concepts, all live</h2>
+  <div class="row" style="margin-top:34px; gap:14px; align-items:stretch;">
+    <div class="card" style="flex:1; border-top:6px solid #f43f5e;"><div class="small">0–6 min</div><h3>The problem</h3><p>Claims from two EHRs, missing diagnosis codes, and why "let the AI code it" fails.</p></div>
+    <div class="card" style="flex:1; border-top:6px solid #f59e0b;"><div class="small">6–9 min</div><h3>Architecture</h3><p>The whole system in one picture.</p></div>
+    <div class="card" style="flex:1; border-top:6px solid #10b981;"><div class="small">9–13 min</div><h3 class="mcp">MCP live</h3><p>How agents reach data through a governed, audited doorway.</p></div>
+    <div class="card" style="flex:1; border-top:6px solid #0ea5e9;"><div class="small">13–18 min</div><h3 class="rag">RAG live</h3><p>Answers grounded in the coding guide, with citations.</p></div>
+  </div>
+  <div class="row" style="margin-top:14px; gap:14px; align-items:stretch;">
+    <div class="card" style="flex:1.35; border-top:6px solid #7c3aed;"><div class="small">18–24 min</div><h3 class="orch">Multi-agent orchestration + human gate</h3><p>Three specialist agents prepare the case; a certified coder decides.</p></div>
+    <div class="card" style="flex:1; border-top:6px solid #a855f7;"><div class="small">24–26 min</div><h3>Governance, cost &amp; teaching</h3><p>How it stays safe, affordable and learnable.</p></div>
+    <div class="card" style="flex:1; border-top:6px solid #334155;"><div class="small">26–30 min</div><h3>Your questions</h3><p>Go deeper wherever it's most useful to you.</p></div>
+  </div>
+  <div class="foot"><span>From Claim to Clean Code</span><span>2</span></div>
+</section>
+
+<!-- 3 · Problem -->
+<section class="slide">
+  <div class="bar bg-hitl"></div><div class="mesh"></div>
+  <div class="kicker hitl">The healthcare problem</div>
+  <h2>Two EHRs. One claims pipeline. A coding gap.</h2>
+  <div class="row" style="margin-top:30px; gap:18px;">
+    <div class="card" style="flex:1; text-align:center;"><div class="num">1,200</div><p style="margin-top:6px">claims in the demo dataset</p></div>
+    <div class="card" style="flex:1; text-align:center; border-color:#fcd34d; background:#fffbeb;"><div class="num" style="color:#d97706">428</div><p style="margin-top:6px">arrive from EHR_B with <b>local</b> codes (DM2, HTN, CHF…)</p></div>
+    <div class="card" style="flex:1; text-align:center; border-color:#fda4af; background:#fff1f2;"><div class="num" style="color:#e11d48">427</div><p style="margin-top:6px">arrive with <b>no ICD-10 code</b>, so they go to a manual coder queue today</p></div>
+  </div>
+  <div class="row" style="margin-top:22px; gap:18px;">
+    <div class="card" style="flex:1;"><h3>What it costs today</h3><ul><li>Delayed billing and denials</li><li>Coder time spent on routine mappings</li><li>Inconsistent coding across sources</li></ul></div>
+    <div class="card" style="flex:1; border-color:#fda4af;"><h3 class="hitl">Why "let the AI code it" fails</h3><ul><li>A guessed code that gets billed is a <b>compliance</b> problem</li><li>Patient data in prompts is a <b>privacy</b> problem</li><li>No record of who decided is an <b>audit</b> problem</li></ul></div>
+  </div>
+  <div class="foot"><span>Synthetic data shaped like real claims (ICD-10-CM, CPT, local codes)</span><span>3</span></div>
+</section>
+
+<!-- 4 · Principle -->
+<section class="slide" style="justify-content:center;">
+  <div class="mesh"></div>
+  <div class="kicker grad">The design principle</div>
+  <h1 style="margin-top:12px;"><span class="orch">Agents prepare.</span> <span style="color:#d97706">Policies route.</span> <span class="hitl">People decide.</span></h1>
+  <div class="row" style="margin-top:40px; gap:18px;">
+    <div class="card" style="flex:1;"><h3 class="mcp">Governed access</h3><p>Agents never touch data directly. They use read-only tools through an MCP server that enforces policy and logs every call.</p></div>
+    <div class="card" style="flex:1;"><h3 class="rag">Grounded knowledge</h3><p>Coding rules come from the approved guide through retrieval, with citations a reviewer can check.</p></div>
+    <div class="card" style="flex:1;"><h3 class="hitl">Accountable decisions</h3><p>Plain code decides when a human must look. A certified coder makes the call, on the record.</p></div>
+  </div>
+  <div class="foot"><span>From Claim to Clean Code</span><span>4</span></div>
+</section>
+
+<!-- 5 · Architecture -->
+<section class="slide">
+  <div class="bar bg-warm"></div><div class="mesh"></div>
+  <div class="kicker" style="color:#d97706">Architecture</div>
+  <h2>The whole system in one picture</h2>
+  <div class="row" style="margin-top:34px; gap:10px; align-items:center;">
+    <div class="node" style="border-color:#cbd5e1; width:120px;">🏥 Claims<span>EHR_A · EHR_B</span></div>
+    <div class="arrow">➜</div>
+    <div class="node" style="border-color:#10b981; background:#ecfdf5; width:140px;">🔌 MCP server<span>read-only tools · audit</span></div>
+    <div class="arrow">➜</div>
+    <div style="flex:1; border:2.5px dashed #a78bfa; border-radius:20px; padding:14px; background:#f5f3ff;">
+      <div style="text-align:center; font-size:12px; font-weight:800; letter-spacing:.1em; color:#7c3aed; text-transform:uppercase; margin-bottom:10px;">Orchestrated workflow · shared case state</div>
+      <div class="row" style="gap:8px;">
+        <div class="node" style="flex:1; border-color:#a78bfa;">🧭 Harmonization<span>local → ICD-10</span></div>
+        <div class="node" style="flex:1; border-color:#a78bfa;">🩺 Coding quality<span>guide rules</span></div>
+        <div class="node" style="flex:1; border-color:#a78bfa;">🔍 Reviewer<span>independent verdict</span></div>
+        <div class="node" style="flex:1; border-color:#f59e0b; background:#fffbeb;">⚖️ Policy router<span>code, not a model</span></div>
+      </div>
+      <div class="node" style="border-color:#0ea5e9; background:#f0f9ff; margin-top:10px;">📚 RAG over the Clinical Coding Guide and the PHI policy, with citations</div>
+    </div>
+    <div class="arrow">➜</div>
+    <div class="col" style="width:140px; gap:10px;">
+      <div class="node" style="border-color:#f43f5e; background:#fff1f2;">🧑‍⚕️ Certified coder<span>human gate</span></div>
+      <div class="node" style="border-color:#cbd5e1;">✅ Publish<span>+ audit trail</span></div>
+    </div>
+  </div>
+  <div class="row" style="margin-top:28px; gap:14px;">
+    <div class="card" style="flex:1; background:#ecfdf5; border-color:#a7f3d0;"><h3 class="mcp">MCP</h3><p>How agents reach data and tools, safely.</p></div>
+    <div class="card" style="flex:1; background:#f0f9ff; border-color:#bae6fd;"><h3 class="rag">RAG</h3><p>How agents know your rules, with sources.</p></div>
+    <div class="card" style="flex:1; background:#f5f3ff; border-color:#ddd6fe;"><h3 class="orch">Orchestration</h3><p>Who does what, and when a human decides.</p></div>
+  </div>
+  <div class="foot"><span>From Claim to Clean Code</span><span>5</span></div>
+</section>
+
+<!-- 6 · MCP -->
+<section class="slide">
+  <div class="bar bg-mcp"></div><div class="mesh"></div>
+  <div class="kicker mcp">Concept 1 · Model Context Protocol</div>
+  <h2>MCP: one governed doorway for every AI agent</h2>
+  <p class="lead">An open standard plug between AI agents and your systems, <b>like USB-C for tools</b>. Build the server once; any MCP-capable agent can use it, under your rules.</p>
+  <div class="row" style="margin-top:22px; gap:22px;">
+    <div class="card" style="flex:1.05;">
+      <h3>How it works</h3>
+      <div class="col" style="gap:10px; margin-top:8px;">
+        <div class="step"><div class="dot bg-mcp">1</div><p><b>Connect</b>: the agent (the client) opens a session with the server</p></div>
+        <div class="step"><div class="dot bg-mcp">2</div><p><b>Discover</b>: <code>tools/list</code> returns tools, input schemas and hints like <i>read-only</i></p></div>
+        <div class="step"><div class="dot bg-mcp">3</div><p><b>Call</b>: <code>tools/call</code> sends a typed request (JSON-RPC)</p></div>
+        <div class="step"><div class="dot bg-mcp">4</div><p><b>Enforce</b>: the server applies policy: read-only, one statement, row caps</p></div>
+        <div class="step"><div class="dot bg-mcp">5</div><p><b>Record</b>: result returned, call written to the audit log</p></div>
+      </div>
+    </div>
+    <div class="col" style="flex:1;">
+      <div class="code">{ "method": "tools/call",
+  "params": { "name": "query_sql",
+    "arguments": { "sql": "SELECT SOURCE_SYSTEM,
+       COUNT(*) FROM claims GROUP BY 1" } } }
+
+→ EHR_A 772 · EHR_B 428
+
+{ "sql": "DELETE FROM claims ..." }
+→ ⛔ Blocked by policy (read-only server)</div>
+      <div class="card" style="background:#ecfdf5; border-color:#a7f3d0;"><h3 class="mcp">Why it matters</h3><p>Security lives in the server, not in a prompt. One integration serves Claude Code, Copilot, Cursor or your own agents.</p></div>
+    </div>
+  </div>
+  <div class="foot"><span>Live in the demo: discover → call → blocked write → audit log</span><span>6</span></div>
+</section>
+
+<!-- 7 · RAG -->
+<section class="slide">
+  <div class="bar bg-rag"></div><div class="mesh"></div>
+  <div class="kicker rag">Concept 2 · Retrieval-Augmented Generation</div>
+  <h2>RAG: an open-book exam with citations</h2>
+  <p class="lead">The model doesn't know your hospital's coding guide. RAG finds the right policy text first, then has the model answer <b>only from it</b>, citing its sources.</p>
+  <div class="row" style="margin-top:22px; gap:8px; align-items:stretch;">
+    <div class="card" style="flex:1; padding:14px;"><div class="dot bg-rag">1</div><h3 style="margin-top:8px; font-size:16px;">Ingest</h3><p style="font-size:13.5px">Coding guide, PHI policy, data dictionary</p></div>
+    <div class="card" style="flex:1; padding:14px;"><div class="dot bg-rag">2</div><h3 style="margin-top:8px; font-size:16px;">Chunk</h3><p style="font-size:13.5px">By section, keeping id + version</p></div>
+    <div class="card" style="flex:1; padding:14px;"><div class="dot bg-rag">3</div><h3 style="margin-top:8px; font-size:16px;">Index</h3><p style="font-size:13.5px">Keyword (BM25); hybrid + vectors in production</p></div>
+    <div class="card" style="flex:1; padding:14px;"><div class="dot bg-rag">4</div><h3 style="margin-top:8px; font-size:16px;">Retrieve</h3><p style="font-size:13.5px">Top chunks for the question</p></div>
+    <div class="card" style="flex:1; padding:14px;"><div class="dot bg-rag">5</div><h3 style="margin-top:8px; font-size:16px;">Generate</h3><p style="font-size:13.5px">Answer only from them; cite or say "not found"</p></div>
+    <div class="card" style="flex:1; padding:14px;"><div class="dot bg-rag">6</div><h3 style="margin-top:8px; font-size:16px;">Evaluate</h3><p style="font-size:13.5px">Citations valid? Sentences supported?</p></div>
+  </div>
+  <div class="row" style="margin-top:18px; gap:18px;">
+    <div class="card" style="flex:1; background:#f0f9ff; border-color:#bae6fd;">
+      <div class="small">Question</div><p><b>"EHR_B sent the local code CHF. Can the AI assign an ICD-10 code?"</b></p>
+      <div class="small" style="margin-top:8px">Top retrieved source</div><p><span class="rag" style="font-weight:800">[CCG-03#2]</span> Local code harmonization: "A local code with no approved mapping (for example CHF without a type) must go to a certified coder; it must not be guessed."</p>
+    </div>
+    <div class="card" style="flex:0.8; border-color:#fda4af;"><h3 class="hitl">Fluent ≠ grounded</h3><p>Without retrieval, the same model gives a confident answer you can't trace to any approved policy. With RAG, every claim points to a source a reviewer can check.</p></div>
+  </div>
+  <div class="foot"><span>Live in the demo: retrieve (no AI) → grounded answer → side-by-side without RAG</span><span>7</span></div>
+</section>
+
+<!-- 8 · Orchestration -->
+<section class="slide">
+  <div class="bar bg-orch"></div><div class="mesh"></div>
+  <div class="kicker orch">Concept 3 · Multi-agent orchestration</div>
+  <h2>Specialist agents, one shared case file</h2>
+  <div class="row" style="margin-top:26px; gap:8px; align-items:center;">
+    <div class="node" style="flex:1; border-color:#a78bfa;">🧭 Harmonization agent<span>approved table first; RAG + LLM suggestion only when no mapping exists</span></div><div class="arrow">➜</div>
+    <div class="node" style="flex:1; border-color:#a78bfa;">🩺 Coding-quality agent<span>deterministic guide rules: format, gender-specific codes, pairings</span></div><div class="arrow">➜</div>
+    <div class="node" style="flex:1; border-color:#a78bfa;">🔍 Reviewer agent<span>LLM, independent verdict + summary for the coder</span></div><div class="arrow">➜</div>
+    <div class="node" style="flex:1; border-color:#f59e0b; background:#fffbeb;">⚖️ Policy router<span>plain code: auto-accept or certified coder</span></div>
+  </div>
+  <div class="row" style="margin-top:24px; gap:18px;">
+    <div class="card" style="flex:1;"><h3 class="orch">How it works</h3><ul>
+      <li><b>Typed shared state</b>: claim, mapping, issues, verdict, route, audit</li>
+      <li>Each agent reads the state, does <b>one job</b>, writes back</li>
+      <li>A <b>conditional edge</b> after the router picks the path</li>
+      <li>Built with LangGraph; the same pattern maps to Bedrock Agents, Databricks, Snowflake Cortex or agent SDKs</li></ul></div>
+    <div class="card" style="flex:1;"><h3>Why more than one agent?</h3><ul>
+      <li><b>Different permissions</b>: only the mapper may suggest codes</li>
+      <li><b>Independent review</b>: the reviewer doesn't share the mapper's reasoning</li>
+      <li><b>Deterministic where possible</b>: rules are code, not prompts</li>
+      <li>Split only when it earns its cost</li></ul></div>
+    <div class="card" style="flex:0.85; background:#fffbeb; border-color:#fcd34d;"><h3 style="color:#b45309">Why the router is code</h3><p>Whether a human sees a case is a <b>policy decision</b>. It must be explainable, testable and stable, so it isn't left to a model.</p></div>
+  </div>
+  <div class="foot"><span>From Claim to Clean Code</span><span>8</span></div>
+</section>
+
+<!-- 9 · HITL -->
+<section class="slide">
+  <div class="bar bg-hitl"></div><div class="mesh"></div>
+  <div class="kicker hitl">Human-in-the-loop</div>
+  <h2>The workflow genuinely stops, and waits for a person</h2>
+  <div class="row" style="margin-top:26px; gap:22px;">
+    <div class="col" style="flex:1.1;">
+      <div class="step"><div class="dot bg-orch">1</div><p><b>Router flags the case</b>: e.g. "no approved mapping → certified coder"</p></div>
+      <div class="step"><div class="dot bg-hitl">2</div><p><b><code>interrupt()</code></b>: the graph pauses; its full state is <b>checkpointed</b></p></div>
+      <div class="step"><div class="dot bg-hitl">3</div><p><b>Coder reviews the evidence</b>: mapping, cited rule findings, reviewer summary</p></div>
+      <div class="step"><div class="dot bg-hitl">4</div><p><b>Decision + reason</b>: approve, reject or query the physician</p></div>
+      <div class="step"><div class="dot bg-orch">5</div><p><b><code>Command(resume)</code></b>: the same case continues from its checkpoint and is published</p></div>
+      <div class="card" style="margin-top:6px; background:#fff1f2; border-color:#fda4af;"><p><b>On this path, nothing is billed until a person decides.</b> If a model call fails, the run stops and nothing is published, so a failure can never turn into an auto-accept.</p></div>
+    </div>
+    <div class="col" style="flex:1;">
+      <div class="small">Every case leaves an audit trail</div>
+      <div class="code">10:02:11  Harmonization agent  LLM suggestion (NOT approved)
+                                conf 0.6
+10:02:11  Coding-quality agent 2 High findings [CCG-03#2]
+10:02:14  Reviewer agent       verdict coder_review
+10:02:14  Policy router        → certified coder queue
+10:09:47  Human (coder)        approve · "documentation
+                                query sent to physician"
+10:09:47  Publisher            record + audit retained</div>
+      <p class="small">Illustrative record. In the live demo you'll see the real one.</p>
+    </div>
+  </div>
+  <div class="foot"><span>From Claim to Clean Code</span><span>9</span></div>
+</section>
+
+<!-- 10 · Demo flow -->
+<section class="slide">
+  <div class="bar bg-orch"></div><div class="mesh"></div>
+  <div class="kicker orch">What you'll see live</div>
+  <h2>Two claims, two different paths</h2>
+  <div class="row" style="margin-top:26px; gap:22px;">
+    <div class="card" style="flex:1; border-color:#fda4af;">
+      <div class="pill" style="background:#ffe4e6; color:#be123c;">CLAIM-002 · local code "CHF"</div>
+      <ul style="margin-top:12px;">
+        <li>No approved mapping in the coding guide</li>
+        <li>Mapper may <b>suggest</b> a code, grounded in CCG-03, but it's marked <b>not approved</b> and confidence is capped</li>
+        <li>Coding rules raise High findings: unmapped, unapproved mapping</li>
+        <li>Router → <b>certified coder</b>. The graph pauses.</li>
+        <li>Coder decides with a reason → published + audited</li>
+      </ul>
+    </div>
+    <div class="card" style="flex:1; border-color:#a7f3d0;">
+      <div class="pill" style="background:#d1fae5; color:#047857;">CLAIM-001 · approved local code</div>
+      <ul style="margin-top:12px;">
+        <li>Approved mapping table: deterministic, no model call for the mapping</li>
+        <li>No rule findings</li>
+        <li>Reviewer agent confident</li>
+        <li>Router → <b>auto-accept</b>, still fully audited</li>
+        <li>Auto-decisions are sampled for QA review</li>
+      </ul>
+    </div>
+  </div>
+  <div class="card" style="margin-top:18px; background:#f5f3ff; border-color:#ddd6fe;"><p><b>Watch for:</b> the coder node turning red and pausing, the evidence the coder sees, and the audit trail written step by step.</p></div>
+  <div class="foot"><span>From Claim to Clean Code</span><span>10</span></div>
+</section>
+
+<!-- 11 · Safety & governance -->
+<section class="slide">
+  <div class="bar bg-dark"></div><div class="mesh"></div>
+  <div class="kicker" style="color:#4338ca">Safety &amp; governance</div>
+  <h2>Threats we design for, and the controls in place</h2>
+  <table style="margin-top:22px;">
+    <tr><th style="width:28%">Threat</th><th style="width:38%">What could happen</th><th>Control in this design</th></tr>
+    <tr><td><b>PHI exposure</b></td><td>Patient identifiers sent to a model or logs</td><td>Identifiers tokenized before any prompt (minimum necessary); aggregates only on dashboards</td></tr>
+    <tr><td><b>Prompt injection</b></td><td>Text inside a claim tells the agent to approve it</td><td>Data marked untrusted; injection detection; policy checks outside the model; human review on trip</td></tr>
+    <tr><td><b>Over-privileged tools</b></td><td>An agent deletes or changes data</td><td>Read-only MCP tools; server-side SQL guard; one statement per call; row caps</td></tr>
+    <tr><td><b>Tool poisoning</b></td><td>A malicious tool description hides instructions</td><td>Approved servers only; descriptions reviewed like code; least privilege</td></tr>
+    <tr><td><b>Hallucinated rules</b></td><td>A confident answer with no basis in policy</td><td>RAG with citations; citation and support checks; golden-set evaluations</td></tr>
+    <tr><td><b>Unaccountable decisions</b></td><td>Nobody can say who decided and why</td><td>Deterministic router; named human decision; audit trail per case</td></tr>
+  </table>
+  <div class="foot"><span>Final regulatory interpretation always sits with the client's compliance team</span><span>11</span></div>
+</section>
+
+<!-- 12 · Cost -->
+<section class="slide">
+  <div class="bar bg-warm"></div><div class="mesh"></div>
+  <div class="kicker" style="color:#d97706">Cost by design</div>
+  <h2>Deterministic first. Model where judgement is needed.</h2>
+  <div class="row" style="margin-top:30px; gap:18px;">
+    <div class="card" style="flex:1; text-align:center; background:#ecfdf5; border-color:#a7f3d0;"><div class="num" style="color:#059669">426 / 427</div><p style="margin-top:8px">local codes mapped by the <b>approved table</b>, with no model call</p></div>
+    <div class="card" style="flex:1; text-align:center; background:#fffbeb; border-color:#fcd34d;"><div class="num" style="color:#d97706">1</div><p style="margin-top:8px">code needs AI judgement ("CHF"), as a <b>suggestion</b> for a coder</p></div>
+  </div>
+  <div class="row" style="margin-top:22px; gap:18px;">
+    <div class="card" style="flex:1;"><h3>Where tokens go</h3><ul><li>Instructions and schemas sent on every call</li><li>Tool results re-sent at each agent step</li><li>Retrieved chunks, retries, agent hand-offs</li></ul></div>
+    <div class="card" style="flex:1;"><h3>Levers we use</h3><ul><li><b>Don't call the model</b> when rules can decide (biggest lever)</li><li>Small models for narrow tasks; caching; trimmed context</li><li>Step limits and token budgets per run</li></ul></div>
+    <div class="card" style="flex:1;"><h3>What we measure</h3><ul><li>Tokens and cost per claim, per run, per decision</li><li>Share of cases reaching a model</li><li>Coder minutes saved vs review backlog</li></ul></div>
+  </div>
+  <div class="foot"><span>Counts from the synthetic demo dataset</span><span>12</span></div>
+</section>
+
+<!-- 13 · From demo to capability -->
+<section class="slide">
+  <div class="bar" style="background:linear-gradient(90deg,#0ea5e9,#8b5cf6,#ec4899)"></div><div class="mesh"></div>
+  <div class="kicker grad">From demo to team capability</div>
+  <h2>Your engineers don't watch this. They build it.</h2>
+  <div class="row" style="margin-top:22px; gap:8px; flex-wrap:wrap;">
+    <span class="pill" style="background:#e0f2fe; color:#0369a1;">D1 · M1 Project setup</span>
+    <span class="pill" style="background:#ffe4e6; color:#be123c;">D1 · M2 Agent-safe guardrails</span>
+    <span class="pill" style="background:#f3e8ff; color:#7e22ce;">D2 · M3 Data agents</span>
+    <span class="pill" style="background:#10b981; color:#fff; box-shadow:0 0 0 3px #a7f3d0;">D2 · M4 RAG + MCP ★</span>
+    <span class="pill" style="background:#fef3c7; color:#b45309;">D3 · M5 Specify</span>
+    <span class="pill" style="background:#cffafe; color:#0e7490;">D3 · M6 Batch vs streaming</span>
+    <span class="pill" style="background:#dbeafe; color:#1d4ed8;">D4 · M7 Pipelines</span>
+    <span class="pill" style="background:#7c3aed; color:#fff; box-shadow:0 0 0 3px #ddd6fe;">D5 · M8 Multi-agent + HITL ★</span>
+    <span class="pill" style="background:#dcfce7; color:#15803d;">D6 · M9 Test &amp; operate</span>
+    <span class="pill" style="background:#ffedd5; color:#c2410c;">D6 · M10 Governance, MDM, tokens</span>
+    <span class="pill" style="background:#e0e7ff; color:#4338ca;">D7 · M11 Dashboards</span>
+    <span class="pill" style="background:#0f172a; color:#fff;">D8 · Capstone reviews</span>
+  </div>
+  <div class="row" style="margin-top:24px; gap:18px;">
+    <div class="card" style="flex:1;"><h3>Every module, the same rhythm</h3>
+      <div class="row" style="gap:6px; margin-top:8px; flex-wrap:wrap;">
+        <span class="pill" style="background:#fce7f3; color:#be185d;">Hook</span><span class="arrow" style="font-size:16px">➜</span>
+        <span class="pill" style="background:#e0e7ff; color:#4338ca;">Concept</span><span class="arrow" style="font-size:16px">➜</span>
+        <span class="pill" style="background:#d1fae5; color:#047857;">Live demo</span><span class="arrow" style="font-size:16px">➜</span>
+        <span class="pill" style="background:#fef3c7; color:#b45309;">Hands-on lab</span><span class="arrow" style="font-size:16px">➜</span>
+        <span class="pill" style="background:#f1f5f9; color:#334155;">Debrief</span>
+      </div>
+      <p style="margin-top:10px;">About 60% hands-on. Banking and Healthcare labs on synthetic data, with answer keys.</p></div>
+    <div class="card" style="flex:1;"><h3>Built for your teams</h3><ul>
+      <li>3–15 years' experience: core lab for all, production stretch goals for seniors</li>
+      <li>Mapped to Databricks, AWS, Snowflake, dbt, Informatica</li>
+      <li>Capstone: build, deploy, survive an injected incident, demo</li></ul></div>
+  </div>
+  <div class="foot"><span>★ = today's demo</span><span>13</span></div>
+</section>
+
+<!-- 14 · Close -->
+<section class="slide" style="background: linear-gradient(135deg, #0f172a 0%, #312e81 60%, #86198f 100%); color:#fff; justify-content:center;">
+  <div class="kicker" style="opacity:.8">In one sentence</div>
+  <div style="font-size:36px; font-weight:750; line-height:1.3; margin-top:16px; max-width:1080px;">
+    <span style="color:#7dd3fc">RAG</span> keeps answers grounded in your policies, <span style="color:#6ee7b7">MCP</span> gives agents a governed doorway to your data, and <span style="color:#c4b5fd">orchestration with a human gate</span> keeps a named person accountable.
+  </div>
+  <div style="margin-top:48px; font-size:28px; font-weight:800;">Thank you. Questions?</div>
+  <div style="position:absolute; bottom:40px; left:72px; font-size:14px; opacity:.75;">All data in this presentation and demo is synthetic. Policies are illustrative.</div>
+</section>
+
+</body>
+</html>

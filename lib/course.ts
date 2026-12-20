@@ -91,4 +91,5 @@ export const KIT_PAGES = [
   { slug: "capstone", title: "Capstone: briefs, coaching, incidents, reviews" },
   { slug: "tough-questions", title: "Tough questions from senior engineers" },
   { slug: "troubleshooting", title: "Troubleshooting the room" },
+  { slug: "client-demo", title: "Client demo: 30-minute healthcare showcase" },
 ];

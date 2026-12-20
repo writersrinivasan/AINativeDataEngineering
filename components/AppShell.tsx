@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import { BookOpen, Home, KeyRound, Menu, Trophy, Database, Coins, GraduationCap, Users } from "lucide-react";
+import { BookOpen, Home, KeyRound, Menu, Trophy, Database, Coins, GraduationCap, Users, Presentation } from "lucide-react";
 import { DAYS, MODULES } from "@/lib/course";
 import { useApp } from "./providers";
 import { KeyDialog } from "./KeyDialog";
@@ -18,6 +18,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
   const nav = (
     <nav className="flex flex-col gap-0.5 text-sm">
+      <NavItem href="/demo" icon={<Presentation className="h-4 w-4 text-fuchsia-500" />} active={path === "/demo"}><span className="bg-gradient-to-r from-rose-500 to-indigo-600 bg-clip-text font-semibold text-transparent">Client demo · 30 min</span></NavItem>
       <NavItem href="/" icon={<Home className="h-4 w-4" />} active={path === "/"}>Course home</NavItem>
       <NavItem href="/trainer" icon={<BookOpen className="h-4 w-4" />} active={path.startsWith("/trainer")}>Trainer kit</NavItem>
       <NavItem href="/datasets" icon={<Database className="h-4 w-4" />} active={path === "/datasets"}>Datasets</NavItem>
